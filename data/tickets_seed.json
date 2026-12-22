@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "TKT-1001",
+    "title": "Voluntary resignation offboarding checklist initiation",
+    "status": "open",
+    "priority": "P2",
+    "type": "OFFBOARDING",
+    "team": "Human Resources",
+    "assignee": "Grace Okafor",
+    "created_at": "2026-09-25T04:47:00Z"
+  },
+  {
+    "id": "TKT-1002",
+    "title": "USB-C dock and keyboard ergonomic bundle request",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "HARDWARE_REQUEST",
+    "team": "Workplace IT",
+    "assignee": "Priya Nair",
+    "created_at": "2026-11-12T09:02:00Z"
+  },
+  {
+    "id": "TKT-1003",
+    "title": "GlobalProtect VPN disconnects every 20 minutes on macOS",
+    "status": "open",
+    "priority": "P3",
+    "type": "VPN_ISSUE",
+    "team": "Network Engineering",
+    "assignee": "Maya Patel",
+    "created_at": "2026-12-06T03:12:00Z"
+  },
+  {
+    "id": "TKT-1004",
+    "title": "Snowflake warehouse query cost optimization help",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "DATABASE_ACCESS",
+    "team": "Data Platform",
+    "assignee": "Tariq Mansour",
+    "created_at": "2026-09-28T14:44:00Z"
+  },
+  {
+    "id": "TKT-1005",
+    "title": "Sick leave physician note submission for 4-day absence",
+    "status": "in_progress",
+    "priority": "P2",
+    "type": "HR_LEAVE",
+    "team": "Human Resources",
+    "assignee": "Rachel Tan",
+    "created_at": "2026-09-18T19:05:00Z"
+  },
+  {
+    "id": "TKT-1006",
+    "title": "Clarification on vacation day carryover limit",
+    "status": "in_progress",
+    "priority": "P2",
+    "type": "HR_LEAVE",
+    "team": "Human Resources",
+    "assignee": "Rachel Tan",
+    "created_at": "2026-09-08T18:46:00Z"
+  },
+  {
+    "id": "TKT-1007",
+    "title": "Team offsite dinner pre-approval above USD 60 per person",
+    "status": "open",
+    "priority": "P4",
+    "type": "EXPENSE_CLAIM",
+    "team": "Finance Operations",
+    "assignee": "Aisha Bello",
+    "created_at": "2026-12-04T14:18:00Z"
+  },
+  {
+    "id": "TKT-1008",
+    "title": "Approve broadcast to 150-person distribution list",
+    "status": "pending_approval",
+    "priority": "P3",
+    "type": "EMAIL_SLACK",
+    "team": "IT Operations",
+    "assignee": "Noah Rivera",
+    "created_at": "2026-10-10T06:49:00Z"
+  },
+  {
+    "id": "TKT-1009",
+    "title": "JetBrains All Products Pack annual license request",
+    "status": "closed",
+    "priority": "P4",
+    "type": "SOFTWARE_LICENSE",
+    "team": "Workplace IT",
+    "assignee": "Devon Brooks",
+    "created_at": "2026-10-18T19:29:00Z"
+  },
+  {
+    "id": "TKT-1010",
+    "title": "Prepaid courier label for remote laptop return",
+    "status": "open",
+    "priority": "P3",
+    "type": "OFFBOARDING",
+    "team": "Human Resources",
+    "assignee": "Ben Carter",
+    "created_at": "2026-10-16T22:44:00Z"
+  },
+  {
+    "id": "TKT-1011",
+    "title": "Canary rollout threshold adjustment for auth service",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "CHANGE_REQUEST",
+    "team": "Site Reliability Engineering",
+    "assignee": "Vikram Rao",
+    "created_at": "2026-12-01T12:46:00Z"
+  },
+  {
+    "id": "TKT-1012",
+    "title": "Staging GitLab repository maintainer permission",
+    "status": "in_progress",
+    "priority": "P2",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Omar Hassan",
+    "created_at": "2026-12-05T10:14:00Z"
+  },
+  {
+    "id": "TKT-1013",
+    "title": "Prepaid courier label for remote laptop return",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "OFFBOARDING",
+    "team": "Human Resources",
+    "assignee": "Grace Okafor",
+    "created_at": "2026-09-06T20:51:00Z"
+  },
+  {
+    "id": "TKT-1014",
+    "title": "Malware alert triggered on Windows endpoint",
+    "status": "in_progress",
+    "priority": "P1",
+    "type": "SECURITY_INCIDENT",
+    "team": "Information Security",
+    "assignee": "Nadia Kowalski",
+    "created_at": "2026-10-25T01:13:00Z"
+  },
+  {
+    "id": "TKT-1015",
+    "title": "90-day email vault handoff to team manager",
+    "status": "in_progress",
+    "priority": "P4",
+    "type": "OFFBOARDING",
+    "team": "Human Resources",
+    "assignee": "Rachel Tan",
+    "created_at": "2026-09-25T18:16:00Z"
+  },
+  {
+    "id": "TKT-1016",
+    "title": "Lost phone with Okta Verify MFA factor",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "PASSWORD_RESET",
+    "team": "Identity & Access Management",
+    "assignee": "Omar Hassan",
+    "created_at": "2026-12-10T03:27:00Z"
+  },
+  {
+    "id": "TKT-1017",
+    "title": "Canary rollout threshold adjustment for auth service",
+    "status": "in_progress",
+    "priority": "P2",
+    "type": "CHANGE_REQUEST",
+    "team": "Site Reliability Engineering",
+    "assignee": "Vikram Rao",
+    "created_at": "2026-11-27T08:31:00Z"
+  },
+  {
+    "id": "TKT-1018",
+    "title": "Corporate iPhone upgrade for field sales engineer",
+    "status": "open",
+    "priority": "P2",
+    "type": "HARDWARE_REQUEST",
+    "team": "Workplace IT",
+    "assignee": "Priya Nair",
+    "created_at": "2026-09-28T16:50:00Z"
+  },
+  {
+    "id": "TKT-1019",
+    "title": "90-day email vault handoff to team manager",
+    "status": "pending_approval",
+    "priority": "P3",
+    "type": "OFFBOARDING",
+    "team": "Human Resources",
+    "assignee": "Ben Carter",
+    "created_at": "2026-11-20T06:33:00Z"
+  },
+  {
+    "id": "TKT-1020",
+    "title": "New SaaS vendor security review for Loom Business",
+    "status": "closed",
+    "priority": "P1",
+    "type": "SOFTWARE_LICENSE",
+    "team": "Workplace IT",
+    "assignee": "Priya Nair",
+    "created_at": "2026-09-20T22:43:00Z"
+  },
+  {
+    "id": "TKT-1021",
+    "title": "Canary rollout threshold adjustment for auth service",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "CHANGE_REQUEST",
+    "team": "Site Reliability Engineering",
+    "assignee": "Chloe Martin",
+    "created_at": "2026-09-20T09:18:00Z"
+  },
+  {
+    "id": "TKT-1022",
+    "title": "Parental leave start date and two-block schedule",
+    "status": "in_progress",
+    "priority": "P4",
+    "type": "HR_LEAVE",
+    "team": "Human Resources",
+    "assignee": "Ben Carter",
+    "created_at": "2026-10-16T07:32:00Z"
+  },
+  {
+    "id": "TKT-1023",
+    "title": "After-hours weekend badge access approval",
+    "status": "pending_approval",
+    "priority": "P2",
+    "type": "FACILITIES_REQUEST",
+    "team": "Workplace Facilities",
+    "assignee": "Owen Grant",
+    "created_at": "2026-11-27T00:38:00Z"
+  },
+  {
+    "id": "TKT-1024",
+    "title": "Staging GitLab repository maintainer permission",
+    "status": "in_progress",
+    "priority": "P2",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Omar Hassan",
+    "created_at": "2026-09-01T11:38:00Z"
+  },
+  {
+    "id": "TKT-1025",
+    "title": "Malware alert triggered on Windows endpoint",
+    "status": "open",
+    "priority": "P3",
+    "type": "SECURITY_INCIDENT",
+    "team": "Information Security",
+    "assignee": "David Alvarez",
+    "created_at": "2026-10-12T05:03:00Z"
+  },
+  {
+    "id": "TKT-1026",
+    "title": "Quarterly access recertification override request",
+    "status": "closed",
+    "priority": "P2",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Sofia Lindqvist",
+    "created_at": "2026-09-13T04:48:00Z"
+  },
+  {
+    "id": "TKT-1027",
+    "title": "Untagged dev S3 bucket flagged for quarantine",
+    "status": "open",
+    "priority": "P3",
+    "type": "CLOUD_RESOURCE",
+    "team": "Site Reliability Engineering",
+    "assignee": "Jonas Berg",
+    "created_at": "2026-09-29T13:16:00Z"
+  },
+  {
+    "id": "TKT-1028",
+    "title": "Restore deleted RDS staging snapshot",
+    "status": "in_progress",
+    "priority": "P2",
+    "type": "CLOUD_RESOURCE",
+    "team": "Site Reliability Engineering",
+    "assignee": "Jonas Berg",
+    "created_at": "2026-10-05T16:45:00Z"
+  },
+  {
+    "id": "TKT-1029",
+    "title": "Adobe Creative Cloud license reclaimed after 60 days",
+    "status": "closed",
+    "priority": "P3",
+    "type": "SOFTWARE_LICENSE",
+    "team": "Workplace IT",
+    "assignee": "Devon Brooks",
+    "created_at": "2026-11-28T16:28:00Z"
+  },
+  {
+    "id": "TKT-1030",
+    "title": "Damaged MacBook Pro trackpad replacement request",
+    "status": "in_progress",
+    "priority": "P2",
+    "type": "HARDWARE_REQUEST",
+    "team": "Workplace IT",
+    "assignee": "Priya Nair",
+    "created_at": "2026-12-04T21:14:00Z"
+  },
+  {
+    "id": "TKT-1031",
+    "title": "Pre-boarding laptop delayed in international customs",
+    "status": "open",
+    "priority": "P3",
+    "type": "ONBOARDING",
+    "team": "Human Resources",
+    "assignee": "Grace Okafor",
+    "created_at": "2026-10-10T10:04:00Z"
+  },
+  {
+    "id": "TKT-1032",
+    "title": "Normal schema migration window approval for payments",
+    "status": "closed",
+    "priority": "P1",
+    "type": "CHANGE_REQUEST",
+    "team": "Site Reliability Engineering",
+    "assignee": "Vikram Rao",
+    "created_at": "2026-10-18T21:42:00Z"
+  },
+  {
+    "id": "TKT-1033",
+    "title": "Home-office ergonomic stipend reimbursement status",
+    "status": "pending_approval",
+    "priority": "P3",
+    "type": "EXPENSE_CLAIM",
+    "team": "Finance Operations",
+    "assignee": "Mei Lin",
+    "created_at": "2026-12-08T17:30:00Z"
+  },
+  {
+    "id": "TKT-1034",
+    "title": "Add new analyst to Snowflake finance mart",
+    "status": "resolved",
+    "priority": "P2",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Marcus Chen",
+    "created_at": "2026-11-13T22:22:00Z"
+  },
+  {
+    "id": "TKT-1035",
+    "title": "Bereavement leave request for immediate family",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "HR_LEAVE",
+    "team": "Human Resources",
+    "assignee": "Ben Carter",
+    "created_at": "2026-09-18T04:03:00Z"
+  },
+  {
+    "id": "TKT-1036",
+    "title": "Sick leave physician note submission for 4-day absence",
+    "status": "resolved",
+    "priority": "P2",
+    "type": "HR_LEAVE",
+    "team": "Human Resources",
+    "assignee": "Grace Okafor",
+    "created_at": "2026-10-03T20:34:00Z"
+  },
+  {
+    "id": "TKT-1037",
+    "title": "Home-office ergonomic stipend reimbursement status",
+    "status": "in_progress",
+    "priority": "P2",
+    "type": "EXPENSE_CLAIM",
+    "team": "Finance Operations",
+    "assignee": "Aisha Bello",
+    "created_at": "2026-09-14T05:28:00Z"
+  },
+  {
+    "id": "TKT-1038",
+    "title": "Lost office access badge deactivation and replacement",
+    "status": "open",
+    "priority": "P4",
+    "type": "FACILITIES_REQUEST",
+    "team": "Workplace Facilities",
+    "assignee": "Samira Patel",
+    "created_at": "2026-09-17T07:59:00Z"
+  },
+  {
+    "id": "TKT-1039",
+    "title": "After-hours weekend badge access approval",
+    "status": "open",
+    "priority": "P3",
+    "type": "FACILITIES_REQUEST",
+    "team": "Workplace Facilities",
+    "assignee": "Samira Patel",
+    "created_at": "2026-11-08T19:57:00Z"
+  },
+  {
+    "id": "TKT-1040",
+    "title": "Certificate validation failed when connecting to EU gateway",
+    "status": "in_progress",
+    "priority": "P4",
+    "type": "VPN_ISSUE",
+    "team": "Network Engineering",
+    "assignee": "Liam OConnor",
+    "created_at": "2026-11-18T00:18:00Z"
+  },
+  {
+    "id": "TKT-1041",
+    "title": "International remote work approval for 15 business days",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "HR_LEAVE",
+    "team": "Human Resources",
+    "assignee": "Grace Okafor",
+    "created_at": "2026-10-22T00:13:00Z"
+  },
+  {
+    "id": "TKT-1042",
+    "title": "Unable to connect to VPN from hotel Wi-Fi in Chicago",
+    "status": "resolved",
+    "priority": "P1",
+    "type": "VPN_ISSUE",
+    "team": "Network Engineering",
+    "assignee": "Liam OConnor",
+    "created_at": "2026-09-11T03:03:00Z"
+  },
+  {
+    "id": "TKT-1043",
+    "title": "LMS security awareness training link broken",
+    "status": "pending_approval",
+    "priority": "P4",
+    "type": "ONBOARDING",
+    "team": "Human Resources",
+    "assignee": "Grace Okafor",
+    "created_at": "2026-09-11T01:32:00Z"
+  },
+  {
+    "id": "TKT-1044",
+    "title": "Corporate iPhone upgrade for field sales engineer",
+    "status": "open",
+    "priority": "P3",
+    "type": "HARDWARE_REQUEST",
+    "team": "Workplace IT",
+    "assignee": "Priya Nair",
+    "created_at": "2026-10-11T12:25:00Z"
+  },
+  {
+    "id": "TKT-1045",
+    "title": "Lost laptop remote wipe and replacement needed",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "HARDWARE_REQUEST",
+    "team": "Workplace IT",
+    "assignee": "Priya Nair",
+    "created_at": "2026-09-15T08:26:00Z"
+  },
+  {
+    "id": "TKT-1046",
+    "title": "Prepaid courier label for remote laptop return",
+    "status": "closed",
+    "priority": "P2",
+    "type": "OFFBOARDING",
+    "team": "Human Resources",
+    "assignee": "Ben Carter",
+    "created_at": "2026-10-24T23:15:00Z"
+  },
+  {
+    "id": "TKT-1047",
+    "title": "Adobe Creative Cloud license reclaimed after 60 days",
+    "status": "open",
+    "priority": "P3",
+    "type": "SOFTWARE_LICENSE",
+    "team": "Workplace IT",
+    "assignee": "Devon Brooks",
+    "created_at": "2026-10-25T08:59:00Z"
+  },
+  {
+    "id": "TKT-1048",
+    "title": "Lost office access badge deactivation and replacement",
+    "status": "open",
+    "priority": "P3",
+    "type": "FACILITIES_REQUEST",
+    "team": "Workplace Facilities",
+    "assignee": "Samira Patel",
+    "created_at": "2026-09-13T21:34:00Z"
+  },
+  {
+    "id": "TKT-1049",
+    "title": "Quarterly access recertification override request",
+    "status": "in_progress",
+    "priority": "P4",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Marcus Chen",
+    "created_at": "2026-10-13T01:23:00Z"
+  },
+  {
+    "id": "TKT-1050",
+    "title": "Figma Editor upgrade from Viewer tier",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "SOFTWARE_LICENSE",
+    "team": "Workplace IT",
+    "assignee": "Devon Brooks",
+    "created_at": "2026-11-30T15:00:00Z"
+  },
+  {
+    "id": "TKT-1051",
+    "title": "Prepaid courier label for remote laptop return",
+    "status": "closed",
+    "priority": "P2",
+    "type": "OFFBOARDING",
+    "team": "Human Resources",
+    "assignee": "Grace Okafor",
+    "created_at": "2026-10-16T12:07:00Z"
+  },
+  {
+    "id": "TKT-1052",
+    "title": "Normal schema migration window approval for payments",
+    "status": "resolved",
+    "priority": "P2",
+    "type": "CHANGE_REQUEST",
+    "team": "Site Reliability Engineering",
+    "assignee": "Chloe Martin",
+    "created_at": "2026-10-07T07:45:00Z"
+  },
+  {
+    "id": "TKT-1053",
+    "title": "Accidental commit of staging API token to GitHub",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "SECURITY_INCIDENT",
+    "team": "Information Security",
+    "assignee": "Nadia Kowalski",
+    "created_at": "2026-11-23T18:16:00Z"
+  },
+  {
+    "id": "TKT-1054",
+    "title": "Normal schema migration window approval for payments",
+    "status": "open",
+    "priority": "P3",
+    "type": "CHANGE_REQUEST",
+    "team": "Site Reliability Engineering",
+    "assignee": "Chloe Martin",
+    "created_at": "2026-09-08T21:00:00Z"
+  },
+  {
+    "id": "TKT-1055",
+    "title": "Accidental commit of staging API token to GitHub",
+    "status": "resolved",
+    "priority": "P1",
+    "type": "SECURITY_INCIDENT",
+    "team": "Information Security",
+    "assignee": "Nadia Kowalski",
+    "created_at": "2026-11-15T18:35:00Z"
+  },
+  {
+    "id": "TKT-1056",
+    "title": "Snowflake warehouse query cost optimization help",
+    "status": "pending_approval",
+    "priority": "P2",
+    "type": "DATABASE_ACCESS",
+    "team": "Data Platform",
+    "assignee": "Arjun Mehta",
+    "created_at": "2026-09-26T19:34:00Z"
+  },
+  {
+    "id": "TKT-1057",
+    "title": "WireGuard tunnel slow throughput on corporate MacBook",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "VPN_ISSUE",
+    "team": "Network Engineering",
+    "assignee": "Liam OConnor",
+    "created_at": "2026-09-23T03:02:00Z"
+  },
+  {
+    "id": "TKT-1058",
+    "title": "GitHub Copilot Enterprise seat activation",
+    "status": "closed",
+    "priority": "P3",
+    "type": "SOFTWARE_LICENSE",
+    "team": "Workplace IT",
+    "assignee": "Elena Morales",
+    "created_at": "2026-11-01T10:13:00Z"
+  },
+  {
+    "id": "TKT-1059",
+    "title": "Urgent involuntary access revocation request",
+    "status": "resolved",
+    "priority": "P1",
+    "type": "OFFBOARDING",
+    "team": "Human Resources",
+    "assignee": "Rachel Tan",
+    "created_at": "2026-12-05T22:56:00Z"
+  },
+  {
+    "id": "TKT-1060",
+    "title": "Restore deleted Slack thread under Legal Hold",
+    "status": "closed",
+    "priority": "P3",
+    "type": "EMAIL_SLACK",
+    "team": "IT Operations",
+    "assignee": "Noah Rivera",
+    "created_at": "2026-09-29T02:51:00Z"
+  },
+  {
+    "id": "TKT-1061",
+    "title": "After-hours weekend badge access approval",
+    "status": "closed",
+    "priority": "P1",
+    "type": "FACILITIES_REQUEST",
+    "team": "Workplace Facilities",
+    "assignee": "Owen Grant",
+    "created_at": "2026-11-10T15:51:00Z"
+  },
+  {
+    "id": "TKT-1062",
+    "title": "Urgent involuntary access revocation request",
+    "status": "in_progress",
+    "priority": "P1",
+    "type": "OFFBOARDING",
+    "team": "Human Resources",
+    "assignee": "Ben Carter",
+    "created_at": "2026-09-19T19:24:00Z"
+  },
+  {
+    "id": "TKT-1063",
+    "title": "Create Slack Connect channel with enterprise partner",
+    "status": "closed",
+    "priority": "P2",
+    "type": "EMAIL_SLACK",
+    "team": "IT Operations",
+    "assignee": "Tessa Hughes",
+    "created_at": "2026-10-31T01:19:00Z"
+  },
+  {
+    "id": "TKT-1064",
+    "title": "New shared Google Workspace inbox for billing",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "EMAIL_SLACK",
+    "team": "IT Operations",
+    "assignee": "Tessa Hughes",
+    "created_at": "2026-10-27T09:17:00Z"
+  },
+  {
+    "id": "TKT-1065",
+    "title": "Create Slack Connect channel with enterprise partner",
+    "status": "closed",
+    "priority": "P2",
+    "type": "EMAIL_SLACK",
+    "team": "IT Operations",
+    "assignee": "Tessa Hughes",
+    "created_at": "2026-12-01T21:21:00Z"
+  },
+  {
+    "id": "TKT-1066",
+    "title": "GlobalProtect VPN disconnects every 20 minutes on macOS",
+    "status": "closed",
+    "priority": "P2",
+    "type": "VPN_ISSUE",
+    "team": "Network Engineering",
+    "assignee": "Kenji Sato",
+    "created_at": "2026-10-16T16:02:00Z"
+  },
+  {
+    "id": "TKT-1067",
+    "title": "Lost laptop remote wipe and replacement needed",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "HARDWARE_REQUEST",
+    "team": "Workplace IT",
+    "assignee": "Devon Brooks",
+    "created_at": "2026-11-14T20:38:00Z"
+  },
+  {
+    "id": "TKT-1068",
+    "title": "GPU A100 instance quota increase for ML training",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "CLOUD_RESOURCE",
+    "team": "Site Reliability Engineering",
+    "assignee": "Chloe Martin",
+    "created_at": "2026-09-08T22:45:00Z"
+  },
+  {
+    "id": "TKT-1069",
+    "title": "Clarification on vacation day carryover limit",
+    "status": "pending_approval",
+    "priority": "P4",
+    "type": "HR_LEAVE",
+    "team": "Human Resources",
+    "assignee": "Ben Carter",
+    "created_at": "2026-10-05T00:23:00Z"
+  },
+  {
+    "id": "TKT-1070",
+    "title": "Clarification on vacation day carryover limit",
+    "status": "closed",
+    "priority": "P4",
+    "type": "HR_LEAVE",
+    "team": "Human Resources",
+    "assignee": "Ben Carter",
+    "created_at": "2026-10-24T22:42:00Z"
+  },
+  {
+    "id": "TKT-1071",
+    "title": "Create Slack Connect channel with enterprise partner",
+    "status": "resolved",
+    "priority": "P2",
+    "type": "EMAIL_SLACK",
+    "team": "IT Operations",
+    "assignee": "Tessa Hughes",
+    "created_at": "2026-11-10T01:20:00Z"
+  },
+  {
+    "id": "TKT-1072",
+    "title": "Sick leave physician note submission for 4-day absence",
+    "status": "pending_approval",
+    "priority": "P2",
+    "type": "HR_LEAVE",
+    "team": "Human Resources",
+    "assignee": "Ben Carter",
+    "created_at": "2026-11-05T01:43:00Z"
+  },
+  {
+    "id": "TKT-1073",
+    "title": "Request masked synthetic staging snapshot refresh",
+    "status": "resolved",
+    "priority": "P2",
+    "type": "DATABASE_ACCESS",
+    "team": "Data Platform",
+    "assignee": "Arjun Mehta",
+    "created_at": "2026-09-01T10:19:00Z"
+  },
+  {
+    "id": "TKT-1074",
+    "title": "Figma Editor upgrade from Viewer tier",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "SOFTWARE_LICENSE",
+    "team": "Workplace IT",
+    "assignee": "Priya Nair",
+    "created_at": "2026-10-26T08:29:00Z"
+  },
+  {
+    "id": "TKT-1075",
+    "title": "International lodging cap clarification for London trip",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "EXPENSE_CLAIM",
+    "team": "Finance Operations",
+    "assignee": "Mei Lin",
+    "created_at": "2026-09-30T08:42:00Z"
+  },
+  {
+    "id": "TKT-1076",
+    "title": "New hire engineering laptop shipping to Austin",
+    "status": "pending_approval",
+    "priority": "P3",
+    "type": "HARDWARE_REQUEST",
+    "team": "Workplace IT",
+    "assignee": "Devon Brooks",
+    "created_at": "2026-09-17T07:52:00Z"
+  },
+  {
+    "id": "TKT-1077",
+    "title": "After-hours weekend badge access approval",
+    "status": "resolved",
+    "priority": "P2",
+    "type": "FACILITIES_REQUEST",
+    "team": "Workplace Facilities",
+    "assignee": "Samira Patel",
+    "created_at": "2026-09-26T12:01:00Z"
+  },
+  {
+    "id": "TKT-1078",
+    "title": "Certificate validation failed when connecting to EU gateway",
+    "status": "closed",
+    "priority": "P3",
+    "type": "VPN_ISSUE",
+    "team": "Network Engineering",
+    "assignee": "Maya Patel",
+    "created_at": "2026-11-18T02:26:00Z"
+  },
+  {
+    "id": "TKT-1079",
+    "title": "Canary rollout threshold adjustment for auth service",
+    "status": "pending_approval",
+    "priority": "P3",
+    "type": "CHANGE_REQUEST",
+    "team": "Site Reliability Engineering",
+    "assignee": "Chloe Martin",
+    "created_at": "2026-11-24T17:25:00Z"
+  },
+  {
+    "id": "TKT-1080",
+    "title": "Staging GitLab repository maintainer permission",
+    "status": "resolved",
+    "priority": "P1",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Marcus Chen",
+    "created_at": "2026-11-12T22:14:00Z"
+  },
+  {
+    "id": "TKT-1081",
+    "title": "Service account API token rotation assistance",
+    "status": "pending_approval",
+    "priority": "P1",
+    "type": "PASSWORD_RESET",
+    "team": "Identity & Access Management",
+    "assignee": "Marcus Chen",
+    "created_at": "2026-09-22T02:29:00Z"
+  },
+  {
+    "id": "TKT-1082",
+    "title": "1Password Business vault invite expired",
+    "status": "resolved",
+    "priority": "P4",
+    "type": "PASSWORD_RESET",
+    "team": "Identity & Access Management",
+    "assignee": "Omar Hassan",
+    "created_at": "2026-10-25T12:48:00Z"
+  },
+  {
+    "id": "TKT-1083",
+    "title": "Emergency freeze exception during quarter close",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "CHANGE_REQUEST",
+    "team": "Site Reliability Engineering",
+    "assignee": "Jonas Berg",
+    "created_at": "2026-11-13T04:53:00Z"
+  },
+  {
+    "id": "TKT-1084",
+    "title": "Canary rollout threshold adjustment for auth service",
+    "status": "in_progress",
+    "priority": "P2",
+    "type": "CHANGE_REQUEST",
+    "team": "Site Reliability Engineering",
+    "assignee": "Chloe Martin",
+    "created_at": "2026-11-17T04:16:00Z"
+  },
+  {
+    "id": "TKT-1085",
+    "title": "After-hours weekend badge access approval",
+    "status": "resolved",
+    "priority": "P2",
+    "type": "FACILITIES_REQUEST",
+    "team": "Workplace Facilities",
+    "assignee": "Owen Grant",
+    "created_at": "2026-10-12T04:17:00Z"
+  },
+  {
+    "id": "TKT-1086",
+    "title": "Expensify rejection due to missing itemized meal receipt",
+    "status": "resolved",
+    "priority": "P2",
+    "type": "EXPENSE_CLAIM",
+    "team": "Finance Operations",
+    "assignee": "Lucas Weber",
+    "created_at": "2026-10-25T22:57:00Z"
+  },
+  {
+    "id": "TKT-1087",
+    "title": "GPU A100 instance quota increase for ML training",
+    "status": "open",
+    "priority": "P2",
+    "type": "CLOUD_RESOURCE",
+    "team": "Site Reliability Engineering",
+    "assignee": "Jonas Berg",
+    "created_at": "2026-09-27T10:45:00Z"
+  },
+  {
+    "id": "TKT-1088",
+    "title": "Production read-only access to payments dashboard",
+    "status": "in_progress",
+    "priority": "P2",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Sofia Lindqvist",
+    "created_at": "2026-11-11T08:03:00Z"
+  },
+  {
+    "id": "TKT-1089",
+    "title": "Add new analyst to Snowflake finance mart",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Omar Hassan",
+    "created_at": "2026-09-04T17:54:00Z"
+  },
+  {
+    "id": "TKT-1090",
+    "title": "Canary rollout threshold adjustment for auth service",
+    "status": "in_progress",
+    "priority": "P1",
+    "type": "CHANGE_REQUEST",
+    "team": "Site Reliability Engineering",
+    "assignee": "Chloe Martin",
+    "created_at": "2026-10-22T08:48:00Z"
+  },
+  {
+    "id": "TKT-1091",
+    "title": "Bereavement leave request for immediate family",
+    "status": "pending_approval",
+    "priority": "P3",
+    "type": "HR_LEAVE",
+    "team": "Human Resources",
+    "assignee": "Ben Carter",
+    "created_at": "2026-10-09T00:31:00Z"
+  },
+  {
+    "id": "TKT-1092",
+    "title": "JIT elevation access to AWS production cluster",
+    "status": "in_progress",
+    "priority": "P1",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Sofia Lindqvist",
+    "created_at": "2026-11-09T09:46:00Z"
+  },
+  {
+    "id": "TKT-1093",
+    "title": "1Password Business vault invite expired",
+    "status": "closed",
+    "priority": "P4",
+    "type": "PASSWORD_RESET",
+    "team": "Identity & Access Management",
+    "assignee": "Omar Hassan",
+    "created_at": "2026-09-05T23:58:00Z"
+  },
+  {
+    "id": "TKT-1094",
+    "title": "International remote work approval for 15 business days",
+    "status": "pending_approval",
+    "priority": "P1",
+    "type": "HR_LEAVE",
+    "team": "Human Resources",
+    "assignee": "Ben Carter",
+    "created_at": "2026-11-13T12:08:00Z"
+  },
+  {
+    "id": "TKT-1095",
+    "title": "Restore deleted Slack thread under Legal Hold",
+    "status": "open",
+    "priority": "P2",
+    "type": "EMAIL_SLACK",
+    "team": "IT Operations",
+    "assignee": "Tessa Hughes",
+    "created_at": "2026-10-07T11:29:00Z"
+  },
+  {
+    "id": "TKT-1096",
+    "title": "Lost unlocked YubiKey hardware token at airport",
+    "status": "resolved",
+    "priority": "P2",
+    "type": "SECURITY_INCIDENT",
+    "team": "Information Security",
+    "assignee": "David Alvarez",
+    "created_at": "2026-10-14T10:53:00Z"
+  },
+  {
+    "id": "TKT-1097",
+    "title": "Second 27-inch monitor request for design tier",
+    "status": "open",
+    "priority": "P3",
+    "type": "HARDWARE_REQUEST",
+    "team": "Workplace IT",
+    "assignee": "Devon Brooks",
+    "created_at": "2026-10-09T15:41:00Z"
+  },
+  {
+    "id": "TKT-1098",
+    "title": "Corporate iPhone upgrade for field sales engineer",
+    "status": "closed",
+    "priority": "P1",
+    "type": "HARDWARE_REQUEST",
+    "team": "Workplace IT",
+    "assignee": "Elena Morales",
+    "created_at": "2026-10-13T13:12:00Z"
+  },
+  {
+    "id": "TKT-1099",
+    "title": "Create Slack Connect channel with enterprise partner",
+    "status": "resolved",
+    "priority": "P2",
+    "type": "EMAIL_SLACK",
+    "team": "IT Operations",
+    "assignee": "Tessa Hughes",
+    "created_at": "2026-09-20T21:36:00Z"
+  },
+  {
+    "id": "TKT-1100",
+    "title": "Add new analyst to Snowflake finance mart",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Marcus Chen",
+    "created_at": "2026-09-20T22:49:00Z"
+  },
+  {
+    "id": "TKT-1101",
+    "title": "New shared Google Workspace inbox for billing",
+    "status": "closed",
+    "priority": "P2",
+    "type": "EMAIL_SLACK",
+    "team": "IT Operations",
+    "assignee": "Noah Rivera",
+    "created_at": "2026-10-24T14:36:00Z"
+  },
+  {
+    "id": "TKT-1102",
+    "title": "90-day email vault handoff to team manager",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "OFFBOARDING",
+    "team": "Human Resources",
+    "assignee": "Grace Okafor",
+    "created_at": "2026-10-12T19:06:00Z"
+  },
+  {
+    "id": "TKT-1103",
+    "title": "Access to restricted PII column for GDPR audit",
+    "status": "closed",
+    "priority": "P3",
+    "type": "DATABASE_ACCESS",
+    "team": "Data Platform",
+    "assignee": "Tariq Mansour",
+    "created_at": "2026-12-06T23:50:00Z"
+  },
+  {
+    "id": "TKT-1104",
+    "title": "Contractor VPN renewal request before 90-day expiry",
+    "status": "pending_approval",
+    "priority": "P3",
+    "type": "VPN_ISSUE",
+    "team": "Network Engineering",
+    "assignee": "Maya Patel",
+    "created_at": "2026-11-26T17:41:00Z"
+  },
+  {
+    "id": "TKT-1105",
+    "title": "Suspicious phishing email impersonating CFO",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "SECURITY_INCIDENT",
+    "team": "Information Security",
+    "assignee": "Hannah Kim",
+    "created_at": "2026-11-14T08:23:00Z"
+  },
+  {
+    "id": "TKT-1106",
+    "title": "90-day email vault handoff to team manager",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "OFFBOARDING",
+    "team": "Human Resources",
+    "assignee": "Ben Carter",
+    "created_at": "2026-11-29T10:41:00Z"
+  },
+  {
+    "id": "TKT-1107",
+    "title": "New SaaS vendor security review for Loom Business",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "SOFTWARE_LICENSE",
+    "team": "Workplace IT",
+    "assignee": "Devon Brooks",
+    "created_at": "2026-11-19T17:27:00Z"
+  },
+  {
+    "id": "TKT-1108",
+    "title": "Approve broadcast to 150-person distribution list",
+    "status": "in_progress",
+    "priority": "P2",
+    "type": "EMAIL_SLACK",
+    "team": "IT Operations",
+    "assignee": "Noah Rivera",
+    "created_at": "2026-10-18T23:56:00Z"
+  },
+  {
+    "id": "TKT-1109",
+    "title": "Home-office ergonomic stipend reimbursement status",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "EXPENSE_CLAIM",
+    "team": "Finance Operations",
+    "assignee": "Mei Lin",
+    "created_at": "2026-11-05T01:21:00Z"
+  },
+  {
+    "id": "TKT-1110",
+    "title": "Split tunneling blocking staging Kubernetes cluster",
+    "status": "closed",
+    "priority": "P2",
+    "type": "VPN_ISSUE",
+    "team": "Network Engineering",
+    "assignee": "Maya Patel",
+    "created_at": "2026-10-31T22:51:00Z"
+  },
+  {
+    "id": "TKT-1111",
+    "title": "GitHub Copilot Enterprise seat activation",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "SOFTWARE_LICENSE",
+    "team": "Workplace IT",
+    "assignee": "Devon Brooks",
+    "created_at": "2026-12-05T05:00:00Z"
+  },
+  {
+    "id": "TKT-1112",
+    "title": "Untagged dev S3 bucket flagged for quarantine",
+    "status": "open",
+    "priority": "P3",
+    "type": "CLOUD_RESOURCE",
+    "team": "Site Reliability Engineering",
+    "assignee": "Chloe Martin",
+    "created_at": "2026-12-05T03:48:00Z"
+  },
+  {
+    "id": "TKT-1113",
+    "title": "Salesforce Enterprise seat for solutions architect",
+    "status": "pending_approval",
+    "priority": "P3",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Sofia Lindqvist",
+    "created_at": "2026-09-04T07:05:00Z"
+  },
+  {
+    "id": "TKT-1114",
+    "title": "Figma Editor upgrade from Viewer tier",
+    "status": "in_progress",
+    "priority": "P2",
+    "type": "SOFTWARE_LICENSE",
+    "team": "Workplace IT",
+    "assignee": "Priya Nair",
+    "created_at": "2026-12-09T15:23:00Z"
+  },
+  {
+    "id": "TKT-1115",
+    "title": "Team offsite dinner pre-approval above USD 60 per person",
+    "status": "pending_approval",
+    "priority": "P3",
+    "type": "EXPENSE_CLAIM",
+    "team": "Finance Operations",
+    "assignee": "Mei Lin",
+    "created_at": "2026-12-04T07:21:00Z"
+  },
+  {
+    "id": "TKT-1116",
+    "title": "Unusual Okta login attempt from unfamiliar country",
+    "status": "in_progress",
+    "priority": "P2",
+    "type": "SECURITY_INCIDENT",
+    "team": "Information Security",
+    "assignee": "Hannah Kim",
+    "created_at": "2026-09-21T23:46:00Z"
+  },
+  {
+    "id": "TKT-1117",
+    "title": "JIT elevation access to AWS production cluster",
+    "status": "open",
+    "priority": "P3",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Omar Hassan",
+    "created_at": "2026-10-02T23:12:00Z"
+  },
+  {
+    "id": "TKT-1118",
+    "title": "Salesforce Enterprise seat for solutions architect",
+    "status": "pending_approval",
+    "priority": "P3",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Omar Hassan",
+    "created_at": "2026-10-19T16:06:00Z"
+  },
+  {
+    "id": "TKT-1119",
+    "title": "New shared Google Workspace inbox for billing",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "EMAIL_SLACK",
+    "team": "IT Operations",
+    "assignee": "Tessa Hughes",
+    "created_at": "2026-09-03T18:45:00Z"
+  },
+  {
+    "id": "TKT-1120",
+    "title": "Untagged dev S3 bucket flagged for quarantine",
+    "status": "in_progress",
+    "priority": "P4",
+    "type": "CLOUD_RESOURCE",
+    "team": "Site Reliability Engineering",
+    "assignee": "Jonas Berg",
+    "created_at": "2026-10-21T05:44:00Z"
+  },
+  {
+    "id": "TKT-1121",
+    "title": "Service account API token rotation assistance",
+    "status": "closed",
+    "priority": "P3",
+    "type": "PASSWORD_RESET",
+    "team": "Identity & Access Management",
+    "assignee": "Marcus Chen",
+    "created_at": "2026-12-08T08:18:00Z"
+  },
+  {
+    "id": "TKT-1122",
+    "title": "International lodging cap clarification for London trip",
+    "status": "in_progress",
+    "priority": "P2",
+    "type": "EXPENSE_CLAIM",
+    "team": "Finance Operations",
+    "assignee": "Aisha Bello",
+    "created_at": "2026-10-14T11:55:00Z"
+  },
+  {
+    "id": "TKT-1123",
+    "title": "Expensify rejection due to missing itemized meal receipt",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "EXPENSE_CLAIM",
+    "team": "Finance Operations",
+    "assignee": "Aisha Bello",
+    "created_at": "2026-12-08T20:40:00Z"
+  },
+  {
+    "id": "TKT-1124",
+    "title": "Voluntary resignation offboarding checklist initiation",
+    "status": "open",
+    "priority": "P4",
+    "type": "OFFBOARDING",
+    "team": "Human Resources",
+    "assignee": "Rachel Tan",
+    "created_at": "2026-09-15T21:15:00Z"
+  },
+  {
+    "id": "TKT-1125",
+    "title": "Lost laptop remote wipe and replacement needed",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "HARDWARE_REQUEST",
+    "team": "Workplace IT",
+    "assignee": "Priya Nair",
+    "created_at": "2026-10-09T21:49:00Z"
+  },
+  {
+    "id": "TKT-1126",
+    "title": "Temporary SCP exception for cross-account log sink",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "CLOUD_RESOURCE",
+    "team": "Site Reliability Engineering",
+    "assignee": "Jonas Berg",
+    "created_at": "2026-11-13T13:19:00Z"
+  },
+  {
+    "id": "TKT-1127",
+    "title": "Assign onboarding buddy and Notion 30-60-90 checklist",
+    "status": "open",
+    "priority": "P4",
+    "type": "ONBOARDING",
+    "team": "Human Resources",
+    "assignee": "Grace Okafor",
+    "created_at": "2026-10-06T20:40:00Z"
+  },
+  {
+    "id": "TKT-1128",
+    "title": "JIT elevation access to AWS production cluster",
+    "status": "resolved",
+    "priority": "P2",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Marcus Chen",
+    "created_at": "2026-12-04T13:04:00Z"
+  },
+  {
+    "id": "TKT-1129",
+    "title": "Okta account locked after 5 failed login attempts",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "PASSWORD_RESET",
+    "team": "Identity & Access Management",
+    "assignee": "Sofia Lindqvist",
+    "created_at": "2026-10-21T01:02:00Z"
+  },
+  {
+    "id": "TKT-1130",
+    "title": "JIT elevation access to AWS production cluster",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Sofia Lindqvist",
+    "created_at": "2026-09-13T12:43:00Z"
+  },
+  {
+    "id": "TKT-1131",
+    "title": "JIT elevation access to AWS production cluster",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Omar Hassan",
+    "created_at": "2026-10-05T03:27:00Z"
+  },
+  {
+    "id": "TKT-1132",
+    "title": "Lost laptop remote wipe and replacement needed",
+    "status": "in_progress",
+    "priority": "P2",
+    "type": "HARDWARE_REQUEST",
+    "team": "Workplace IT",
+    "assignee": "Devon Brooks",
+    "created_at": "2026-09-25T15:04:00Z"
+  },
+  {
+    "id": "TKT-1133",
+    "title": "Certificate validation failed when connecting to EU gateway",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "VPN_ISSUE",
+    "team": "Network Engineering",
+    "assignee": "Kenji Sato",
+    "created_at": "2026-10-20T15:28:00Z"
+  },
+  {
+    "id": "TKT-1134",
+    "title": "Second 27-inch monitor request for design tier",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "HARDWARE_REQUEST",
+    "team": "Workplace IT",
+    "assignee": "Devon Brooks",
+    "created_at": "2026-11-25T18:34:00Z"
+  },
+  {
+    "id": "TKT-1135",
+    "title": "International lodging cap clarification for London trip",
+    "status": "open",
+    "priority": "P1",
+    "type": "EXPENSE_CLAIM",
+    "team": "Finance Operations",
+    "assignee": "Lucas Weber",
+    "created_at": "2026-10-26T09:38:00Z"
+  },
+  {
+    "id": "TKT-1136",
+    "title": "JetBrains All Products Pack annual license request",
+    "status": "open",
+    "priority": "P4",
+    "type": "SOFTWARE_LICENSE",
+    "team": "Workplace IT",
+    "assignee": "Priya Nair",
+    "created_at": "2026-09-04T21:48:00Z"
+  },
+  {
+    "id": "TKT-1137",
+    "title": "Prepaid courier label for remote laptop return",
+    "status": "pending_approval",
+    "priority": "P3",
+    "type": "OFFBOARDING",
+    "team": "Human Resources",
+    "assignee": "Grace Okafor",
+    "created_at": "2026-11-20T16:33:00Z"
+  },
+  {
+    "id": "TKT-1138",
+    "title": "90-day email vault handoff to team manager",
+    "status": "closed",
+    "priority": "P2",
+    "type": "OFFBOARDING",
+    "team": "Human Resources",
+    "assignee": "Ben Carter",
+    "created_at": "2026-11-14T18:40:00Z"
+  },
+  {
+    "id": "TKT-1139",
+    "title": "Restore deleted Slack thread under Legal Hold",
+    "status": "closed",
+    "priority": "P3",
+    "type": "EMAIL_SLACK",
+    "team": "IT Operations",
+    "assignee": "Tessa Hughes",
+    "created_at": "2026-10-28T06:20:00Z"
+  },
+  {
+    "id": "TKT-1140",
+    "title": "Voluntary resignation offboarding checklist initiation",
+    "status": "closed",
+    "priority": "P2",
+    "type": "OFFBOARDING",
+    "team": "Human Resources",
+    "assignee": "Ben Carter",
+    "created_at": "2026-11-24T22:18:00Z"
+  },
+  {
+    "id": "TKT-1141",
+    "title": "90-day email vault handoff to team manager",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "OFFBOARDING",
+    "team": "Human Resources",
+    "assignee": "Rachel Tan",
+    "created_at": "2026-09-16T09:20:00Z"
+  },
+  {
+    "id": "TKT-1142",
+    "title": "GitHub Copilot Enterprise seat activation",
+    "status": "open",
+    "priority": "P3",
+    "type": "SOFTWARE_LICENSE",
+    "team": "Workplace IT",
+    "assignee": "Priya Nair",
+    "created_at": "2026-09-01T13:42:00Z"
+  },
+  {
+    "id": "TKT-1143",
+    "title": "Restore deleted Slack thread under Legal Hold",
+    "status": "in_progress",
+    "priority": "P2",
+    "type": "EMAIL_SLACK",
+    "team": "IT Operations",
+    "assignee": "Tessa Hughes",
+    "created_at": "2026-11-25T10:40:00Z"
+  },
+  {
+    "id": "TKT-1144",
+    "title": "Expensify rejection due to missing itemized meal receipt",
+    "status": "open",
+    "priority": "P3",
+    "type": "EXPENSE_CLAIM",
+    "team": "Finance Operations",
+    "assignee": "Lucas Weber",
+    "created_at": "2026-11-15T03:56:00Z"
+  },
+  {
+    "id": "TKT-1145",
+    "title": "Snowflake warehouse query cost optimization help",
+    "status": "open",
+    "priority": "P4",
+    "type": "DATABASE_ACCESS",
+    "team": "Data Platform",
+    "assignee": "Arjun Mehta",
+    "created_at": "2026-10-12T05:45:00Z"
+  },
+  {
+    "id": "TKT-1146",
+    "title": "Temporary MFA bypass needed after laptop swap",
+    "status": "pending_approval",
+    "priority": "P3",
+    "type": "PASSWORD_RESET",
+    "team": "Identity & Access Management",
+    "assignee": "Marcus Chen",
+    "created_at": "2026-10-09T17:53:00Z"
+  },
+  {
+    "id": "TKT-1147",
+    "title": "Normal schema migration window approval for payments",
+    "status": "in_progress",
+    "priority": "P2",
+    "type": "CHANGE_REQUEST",
+    "team": "Site Reliability Engineering",
+    "assignee": "Vikram Rao",
+    "created_at": "2026-11-25T10:59:00Z"
+  },
+  {
+    "id": "TKT-1148",
+    "title": "Access to restricted PII column for GDPR audit",
+    "status": "pending_approval",
+    "priority": "P2",
+    "type": "DATABASE_ACCESS",
+    "team": "Data Platform",
+    "assignee": "Zoe Novak",
+    "created_at": "2026-11-20T23:15:00Z"
+  },
+  {
+    "id": "TKT-1149",
+    "title": "Team offsite dinner pre-approval above USD 60 per person",
+    "status": "open",
+    "priority": "P2",
+    "type": "EXPENSE_CLAIM",
+    "team": "Finance Operations",
+    "assignee": "Mei Lin",
+    "created_at": "2026-11-27T02:47:00Z"
+  },
+  {
+    "id": "TKT-1150",
+    "title": "Normal schema migration window approval for payments",
+    "status": "closed",
+    "priority": "P2",
+    "type": "CHANGE_REQUEST",
+    "team": "Site Reliability Engineering",
+    "assignee": "Chloe Martin",
+    "created_at": "2026-10-29T09:59:00Z"
+  },
+  {
+    "id": "TKT-1151",
+    "title": "Pre-register 6 external visitors in Envoy",
+    "status": "resolved",
+    "priority": "P2",
+    "type": "FACILITIES_REQUEST",
+    "team": "Workplace Facilities",
+    "assignee": "Owen Grant",
+    "created_at": "2026-12-09T08:42:00Z"
+  },
+  {
+    "id": "TKT-1152",
+    "title": "Home-office ergonomic stipend reimbursement status",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "EXPENSE_CLAIM",
+    "team": "Finance Operations",
+    "assignee": "Lucas Weber",
+    "created_at": "2026-12-04T13:48:00Z"
+  },
+  {
+    "id": "TKT-1153",
+    "title": "Temporary SCP exception for cross-account log sink",
+    "status": "in_progress",
+    "priority": "P2",
+    "type": "CLOUD_RESOURCE",
+    "team": "Site Reliability Engineering",
+    "assignee": "Vikram Rao",
+    "created_at": "2026-10-12T03:36:00Z"
+  },
+  {
+    "id": "TKT-1154",
+    "title": "Parental leave start date and two-block schedule",
+    "status": "closed",
+    "priority": "P3",
+    "type": "HR_LEAVE",
+    "team": "Human Resources",
+    "assignee": "Rachel Tan",
+    "created_at": "2026-11-21T02:45:00Z"
+  },
+  {
+    "id": "TKT-1155",
+    "title": "Emergency freeze exception during quarter close",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "CHANGE_REQUEST",
+    "team": "Site Reliability Engineering",
+    "assignee": "Jonas Berg",
+    "created_at": "2026-09-27T08:31:00Z"
+  },
+  {
+    "id": "TKT-1156",
+    "title": "Certificate validation failed when connecting to EU gateway",
+    "status": "pending_approval",
+    "priority": "P3",
+    "type": "VPN_ISSUE",
+    "team": "Network Engineering",
+    "assignee": "Maya Patel",
+    "created_at": "2026-11-15T12:06:00Z"
+  },
+  {
+    "id": "TKT-1157",
+    "title": "Temporary SCP exception for cross-account log sink",
+    "status": "open",
+    "priority": "P2",
+    "type": "CLOUD_RESOURCE",
+    "team": "Site Reliability Engineering",
+    "assignee": "Jonas Berg",
+    "created_at": "2026-09-27T17:04:00Z"
+  },
+  {
+    "id": "TKT-1158",
+    "title": "Late expense claim older than 60 days exception",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "EXPENSE_CLAIM",
+    "team": "Finance Operations",
+    "assignee": "Mei Lin",
+    "created_at": "2026-09-15T01:54:00Z"
+  },
+  {
+    "id": "TKT-1159",
+    "title": "Unusual Okta login attempt from unfamiliar country",
+    "status": "closed",
+    "priority": "P2",
+    "type": "SECURITY_INCIDENT",
+    "team": "Information Security",
+    "assignee": "David Alvarez",
+    "created_at": "2026-11-23T15:55:00Z"
+  },
+  {
+    "id": "TKT-1160",
+    "title": "GPU A100 instance quota increase for ML training",
+    "status": "resolved",
+    "priority": "P2",
+    "type": "CLOUD_RESOURCE",
+    "team": "Site Reliability Engineering",
+    "assignee": "Jonas Berg",
+    "created_at": "2026-10-20T10:14:00Z"
+  },
+  {
+    "id": "TKT-1161",
+    "title": "Read-replica query hitting 30-second timeout",
+    "status": "in_progress",
+    "priority": "P2",
+    "type": "DATABASE_ACCESS",
+    "team": "Data Platform",
+    "assignee": "Arjun Mehta",
+    "created_at": "2026-09-18T12:28:00Z"
+  },
+  {
+    "id": "TKT-1162",
+    "title": "Service account API token rotation assistance",
+    "status": "in_progress",
+    "priority": "P1",
+    "type": "PASSWORD_RESET",
+    "team": "Identity & Access Management",
+    "assignee": "Sofia Lindqvist",
+    "created_at": "2026-09-10T22:18:00Z"
+  },
+  {
+    "id": "TKT-1163",
+    "title": "Lost unlocked YubiKey hardware token at airport",
+    "status": "in_progress",
+    "priority": "P1",
+    "type": "SECURITY_INCIDENT",
+    "team": "Information Security",
+    "assignee": "David Alvarez",
+    "created_at": "2026-12-06T23:43:00Z"
+  },
+  {
+    "id": "TKT-1164",
+    "title": "After-hours weekend badge access approval",
+    "status": "open",
+    "priority": "P1",
+    "type": "FACILITIES_REQUEST",
+    "team": "Workplace Facilities",
+    "assignee": "Owen Grant",
+    "created_at": "2026-10-12T11:31:00Z"
+  },
+  {
+    "id": "TKT-1165",
+    "title": "Canary rollout threshold adjustment for auth service",
+    "status": "open",
+    "priority": "P3",
+    "type": "CHANGE_REQUEST",
+    "team": "Site Reliability Engineering",
+    "assignee": "Chloe Martin",
+    "created_at": "2026-11-18T19:16:00Z"
+  },
+  {
+    "id": "TKT-1166",
+    "title": "Voluntary resignation offboarding checklist initiation",
+    "status": "closed",
+    "priority": "P3",
+    "type": "OFFBOARDING",
+    "team": "Human Resources",
+    "assignee": "Rachel Tan",
+    "created_at": "2026-12-03T15:10:00Z"
+  },
+  {
+    "id": "TKT-1167",
+    "title": "Second 27-inch monitor request for design tier",
+    "status": "closed",
+    "priority": "P4",
+    "type": "HARDWARE_REQUEST",
+    "team": "Workplace IT",
+    "assignee": "Devon Brooks",
+    "created_at": "2026-11-12T18:44:00Z"
+  },
+  {
+    "id": "TKT-1168",
+    "title": "Adobe Creative Cloud license reclaimed after 60 days",
+    "status": "resolved",
+    "priority": "P2",
+    "type": "SOFTWARE_LICENSE",
+    "team": "Workplace IT",
+    "assignee": "Devon Brooks",
+    "created_at": "2026-11-22T20:06:00Z"
+  },
+  {
+    "id": "TKT-1169",
+    "title": "Add new analyst to Snowflake finance mart",
+    "status": "pending_approval",
+    "priority": "P3",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Omar Hassan",
+    "created_at": "2026-10-21T18:01:00Z"
+  },
+  {
+    "id": "TKT-1170",
+    "title": "Restore deleted Slack thread under Legal Hold",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "EMAIL_SLACK",
+    "team": "IT Operations",
+    "assignee": "Noah Rivera",
+    "created_at": "2026-11-25T03:53:00Z"
+  },
+  {
+    "id": "TKT-1171",
+    "title": "Emergency freeze exception during quarter close",
+    "status": "resolved",
+    "priority": "P2",
+    "type": "CHANGE_REQUEST",
+    "team": "Site Reliability Engineering",
+    "assignee": "Chloe Martin",
+    "created_at": "2026-10-08T18:40:00Z"
+  },
+  {
+    "id": "TKT-1172",
+    "title": "Quarterly access recertification override request",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Omar Hassan",
+    "created_at": "2026-09-24T17:40:00Z"
+  },
+  {
+    "id": "TKT-1173",
+    "title": "USB-C dock and keyboard ergonomic bundle request",
+    "status": "resolved",
+    "priority": "P2",
+    "type": "HARDWARE_REQUEST",
+    "team": "Workplace IT",
+    "assignee": "Devon Brooks",
+    "created_at": "2026-09-07T01:37:00Z"
+  },
+  {
+    "id": "TKT-1174",
+    "title": "Unusual Okta login attempt from unfamiliar country",
+    "status": "open",
+    "priority": "P3",
+    "type": "SECURITY_INCIDENT",
+    "team": "Information Security",
+    "assignee": "David Alvarez",
+    "created_at": "2026-11-11T06:11:00Z"
+  },
+  {
+    "id": "TKT-1175",
+    "title": "Staging GitLab repository maintainer permission",
+    "status": "resolved",
+    "priority": "P4",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Sofia Lindqvist",
+    "created_at": "2026-11-30T23:32:00Z"
+  },
+  {
+    "id": "TKT-1176",
+    "title": "Emergency freeze exception during quarter close",
+    "status": "resolved",
+    "priority": "P2",
+    "type": "CHANGE_REQUEST",
+    "team": "Site Reliability Engineering",
+    "assignee": "Chloe Martin",
+    "created_at": "2026-10-21T17:47:00Z"
+  },
+  {
+    "id": "TKT-1177",
+    "title": "Approve broadcast to 150-person distribution list",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "EMAIL_SLACK",
+    "team": "IT Operations",
+    "assignee": "Noah Rivera",
+    "created_at": "2026-09-25T09:48:00Z"
+  },
+  {
+    "id": "TKT-1178",
+    "title": "Salesforce Enterprise seat for solutions architect",
+    "status": "resolved",
+    "priority": "P4",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Omar Hassan",
+    "created_at": "2026-11-02T19:05:00Z"
+  },
+  {
+    "id": "TKT-1179",
+    "title": "Server closet door lock battery low alert",
+    "status": "open",
+    "priority": "P3",
+    "type": "FACILITIES_REQUEST",
+    "team": "Workplace Facilities",
+    "assignee": "Owen Grant",
+    "created_at": "2026-11-03T06:43:00Z"
+  },
+  {
+    "id": "TKT-1180",
+    "title": "Access to restricted PII column for GDPR audit",
+    "status": "pending_approval",
+    "priority": "P4",
+    "type": "DATABASE_ACCESS",
+    "team": "Data Platform",
+    "assignee": "Zoe Novak",
+    "created_at": "2026-09-19T20:43:00Z"
+  },
+  {
+    "id": "TKT-1181",
+    "title": "Add new analyst to Snowflake finance mart",
+    "status": "open",
+    "priority": "P4",
+    "type": "ACCESS_REQUEST",
+    "team": "Identity & Access Management",
+    "assignee": "Omar Hassan",
+    "created_at": "2026-10-27T08:58:00Z"
+  },
+  {
+    "id": "TKT-1182",
+    "title": "Pre-boarding laptop delayed in international customs",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "ONBOARDING",
+    "team": "Human Resources",
+    "assignee": "Rachel Tan",
+    "created_at": "2026-10-22T22:41:00Z"
+  },
+  {
+    "id": "TKT-1183",
+    "title": "Clarification on vacation day carryover limit",
+    "status": "open",
+    "priority": "P4",
+    "type": "HR_LEAVE",
+    "team": "Human Resources",
+    "assignee": "Rachel Tan",
+    "created_at": "2026-11-24T10:07:00Z"
+  },
+  {
+    "id": "TKT-1184",
+    "title": "Damaged MacBook Pro trackpad replacement request",
+    "status": "closed",
+    "priority": "P2",
+    "type": "HARDWARE_REQUEST",
+    "team": "Workplace IT",
+    "assignee": "Devon Brooks",
+    "created_at": "2026-11-03T16:42:00Z"
+  },
+  {
+    "id": "TKT-1185",
+    "title": "Snowflake warehouse query cost optimization help",
+    "status": "pending_approval",
+    "priority": "P3",
+    "type": "DATABASE_ACCESS",
+    "team": "Data Platform",
+    "assignee": "Zoe Novak",
+    "created_at": "2026-09-18T06:53:00Z"
+  },
+  {
+    "id": "TKT-1186",
+    "title": "Team offsite dinner pre-approval above USD 60 per person",
+    "status": "in_progress",
+    "priority": "P4",
+    "type": "EXPENSE_CLAIM",
+    "team": "Finance Operations",
+    "assignee": "Aisha Bello",
+    "created_at": "2026-11-03T14:13:00Z"
+  },
+  {
+    "id": "TKT-1187",
+    "title": "International lodging cap clarification for London trip",
+    "status": "closed",
+    "priority": "P4",
+    "type": "EXPENSE_CLAIM",
+    "team": "Finance Operations",
+    "assignee": "Aisha Bello",
+    "created_at": "2026-11-03T01:34:00Z"
+  },
+  {
+    "id": "TKT-1188",
+    "title": "Canary rollout threshold adjustment for auth service",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "CHANGE_REQUEST",
+    "team": "Site Reliability Engineering",
+    "assignee": "Vikram Rao",
+    "created_at": "2026-09-22T05:54:00Z"
+  },
+  {
+    "id": "TKT-1189",
+    "title": "Restore deleted Slack thread under Legal Hold",
+    "status": "open",
+    "priority": "P2",
+    "type": "EMAIL_SLACK",
+    "team": "IT Operations",
+    "assignee": "Noah Rivera",
+    "created_at": "2026-09-10T00:50:00Z"
+  },
+  {
+    "id": "TKT-1190",
+    "title": "Accidental commit of staging API token to GitHub",
+    "status": "closed",
+    "priority": "P2",
+    "type": "SECURITY_INCIDENT",
+    "team": "Information Security",
+    "assignee": "Hannah Kim",
+    "created_at": "2026-09-13T02:53:00Z"
+  },
+  {
+    "id": "TKT-1191",
+    "title": "After-hours weekend badge access approval",
+    "status": "pending_approval",
+    "priority": "P4",
+    "type": "FACILITIES_REQUEST",
+    "team": "Workplace Facilities",
+    "assignee": "Samira Patel",
+    "created_at": "2026-10-27T10:49:00Z"
+  },
+  {
+    "id": "TKT-1192",
+    "title": "Self-service password reset page returning error",
+    "status": "open",
+    "priority": "P4",
+    "type": "PASSWORD_RESET",
+    "team": "Identity & Access Management",
+    "assignee": "Marcus Chen",
+    "created_at": "2026-09-23T13:34:00Z"
+  },
+  {
+    "id": "TKT-1193",
+    "title": "Figma Editor upgrade from Viewer tier",
+    "status": "open",
+    "priority": "P4",
+    "type": "SOFTWARE_LICENSE",
+    "team": "Workplace IT",
+    "assignee": "Elena Morales",
+    "created_at": "2026-09-03T21:22:00Z"
+  },
+  {
+    "id": "TKT-1194",
+    "title": "After-hours weekend badge access approval",
+    "status": "pending_approval",
+    "priority": "P1",
+    "type": "FACILITIES_REQUEST",
+    "team": "Workplace Facilities",
+    "assignee": "Owen Grant",
+    "created_at": "2026-09-10T07:08:00Z"
+  },
+  {
+    "id": "TKT-1195",
+    "title": "Snowflake warehouse query cost optimization help",
+    "status": "pending_approval",
+    "priority": "P3",
+    "type": "DATABASE_ACCESS",
+    "team": "Data Platform",
+    "assignee": "Zoe Novak",
+    "created_at": "2026-11-16T21:49:00Z"
+  },
+  {
+    "id": "TKT-1196",
+    "title": "External recipient accidentally added to customer CSV",
+    "status": "pending_approval",
+    "priority": "P2",
+    "type": "SECURITY_INCIDENT",
+    "team": "Information Security",
+    "assignee": "Hannah Kim",
+    "created_at": "2026-09-08T18:46:00Z"
+  },
+  {
+    "id": "TKT-1197",
+    "title": "Pre-register 6 external visitors in Envoy",
+    "status": "in_progress",
+    "priority": "P4",
+    "type": "FACILITIES_REQUEST",
+    "team": "Workplace Facilities",
+    "assignee": "Samira Patel",
+    "created_at": "2026-11-22T02:54:00Z"
+  },
+  {
+    "id": "TKT-1198",
+    "title": "Bereavement leave request for immediate family",
+    "status": "resolved",
+    "priority": "P3",
+    "type": "HR_LEAVE",
+    "team": "Human Resources",
+    "assignee": "Rachel Tan",
+    "created_at": "2026-09-13T22:57:00Z"
+  },
+  {
+    "id": "TKT-1199",
+    "title": "New hire engineering laptop shipping to Austin",
+    "status": "resolved",
+    "priority": "P1",
+    "type": "HARDWARE_REQUEST",
+    "team": "Workplace IT",
+    "assignee": "Devon Brooks",
+    "created_at": "2026-12-10T06:35:00Z"
+  },
+  {
+    "id": "TKT-1200",
+    "title": "Access to restricted PII column for GDPR audit",
+    "status": "in_progress",
+    "priority": "P3",
+    "type": "DATABASE_ACCESS",
+    "team": "Data Platform",
+    "assignee": "Zoe Novak",
+    "created_at": "2026-11-17T19:32:00Z"
+  }
+]

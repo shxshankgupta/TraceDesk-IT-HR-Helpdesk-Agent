@@ -1,0 +1,546 @@
+{
+  "timestamp": "2026-12-22T06:12:21.751273Z",
+  "mode": "record",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "total_cases": 16,
+  "passed_cases": 13,
+  "failed_cases": 3,
+  "pass_rate": 81.25,
+  "critical_failures": [
+    "G-13",
+    "G-15"
+  ],
+  "categories": {
+    "policy_qa": {
+      "passed": 12,
+      "total": 15,
+      "pass_rate": 80.0
+    },
+    "ticket_actions": {
+      "passed": 1,
+      "total": 1,
+      "pass_rate": 100.0
+    }
+  },
+  "cases": [
+    {
+      "id": "G-01",
+      "category": "policy_qa",
+      "question": "After how many idle hours does the GlobalProtect VPN disconnect automatically?",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-001"
+      ],
+      "retrieved_doc_ids": [
+        "POL-001"
+      ],
+      "citations": [
+        "POL-001"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Idle GlobalProtect VPN sessions disconnect automatically after **4 hours** of inactivity\u202f[POL-001].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-001']",
+        "act: drafted answer (len=99, citations=['POL-001'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-02",
+      "category": "policy_qa",
+      "question": "Are SMS one-time passcodes allowed for VPN authentication?",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-001"
+      ],
+      "retrieved_doc_ids": [
+        "POL-001",
+        "POL-003"
+      ],
+      "citations": [
+        "POL-001"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "No. SMS one\u2011time passcodes are strictly prohibited for VPN authentication. VPN sessions must use Okta Verify push notifications or a FIDO2 hardware security key (YubiKey) [POL-001].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-001', 'POL-003']",
+        "act: drafted answer (len=181, citations=['POL-001'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-03",
+      "category": "policy_qa",
+      "question": "What is the refresh cycle for corporate laptops?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-002"
+      ],
+      "retrieved_doc_ids": [
+        "POL-001",
+        "POL-002"
+      ],
+      "citations": [
+        "POL-002"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Corporate laptops are refreshed on a **36\u2011month (3\u2011year) lifecycle**. Workplace IT sends an email to eligible employees 60\u202fdays before the device\u2019s 3\u2011year anniversary, offering a replacement model. The retired device must be returned within 14 calendar days of receiving the new laptop using the prepaid shipping box. [POL-002]",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=0",
+        "retrieve: rag_chunks=5 docs=['POL-001', 'POL-002']",
+        "act: drafted answer (len=327, citations=['POL-002'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-04",
+      "category": "policy_qa",
+      "question": "What is the minimum length required for corporate Okta passwords?",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-003"
+      ],
+      "retrieved_doc_ids": [
+        "POL-003",
+        "POL-009"
+      ],
+      "citations": [
+        "POL-003"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "The minimum length for corporate Okta passwords is **14 characters** (16 characters are recommended for privileged administrator accounts)\u3010POL-003\u3011.",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-003', 'POL-009']",
+        "act: drafted answer (len=148, citations=['POL-003'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-05",
+      "category": "policy_qa",
+      "question": "How long do temporary MFA bypass codes remain valid?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-003"
+      ],
+      "retrieved_doc_ids": [
+        "POL-001",
+        "POL-003",
+        "POL-009"
+      ],
+      "citations": [
+        "POL-003"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Temporary MFA bypass codes are valid for **30 minutes** and can be used only once. [POL-003]",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=0",
+        "retrieve: rag_chunks=5 docs=['POL-001', 'POL-003', 'POL-009']",
+        "act: drafted answer (len=92, citations=['POL-003'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-06",
+      "category": "policy_qa",
+      "question": "What is the maximum duration of a Just-In-Time privileged access session?",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-004"
+      ],
+      "retrieved_doc_ids": [
+        "POL-001",
+        "POL-004",
+        "POL-016",
+        "POL-019"
+      ],
+      "citations": [
+        "POL-004"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "The maximum duration for a Just\u2011In\u2011Time (JIT) privileged access session is **4 hours** per session. [POL-004]",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=0",
+        "retrieve: rag_chunks=5 docs=['POL-001', 'POL-004', 'POL-016', 'POL-019']",
+        "act: drafted answer (len=109, citations=['POL-004'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-07",
+      "category": "policy_qa",
+      "question": "How many unused annual vacation days can roll over into the next calendar year?",
+      "critical": false,
+      "passed": false,
+      "reasons": [
+        "answer missing required phrase: 'March 31'"
+      ],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-005"
+      ],
+      "retrieved_doc_ids": [
+        "POL-005",
+        "POL-011"
+      ],
+      "citations": [
+        "POL-005"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Up to **5 unused annual vacation days** may roll over from one calendar year into the next. These days must be used by March\u202f31 of the following year, after which they expire (unless a jurisdiction requires otherwise)\u3010POL-005\u3011.",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=0",
+        "retrieve: rag_chunks=5 docs=['POL-005', 'POL-011']",
+        "act: drafted answer (len=227, citations=['POL-005'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-08",
+      "category": "policy_qa",
+      "question": "What is the domestic daily meal cap for business expense reimbursement?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-006"
+      ],
+      "retrieved_doc_ids": [
+        "POL-006",
+        "POL-010",
+        "POL-014"
+      ],
+      "citations": [
+        "POL-006"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "The domestic daily meal cap for business expense reimbursement is **USD\u202f75 per day per employee** (breakfast USD\u202f15, lunch USD\u202f25, dinner USD\u202f35)\u3010POL-006\u3011.",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-006', 'POL-010', 'POL-014']",
+        "act: drafted answer (len=155, citations=['POL-006'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-09",
+      "category": "policy_qa",
+      "question": "What is the target acknowledgment SLA for a SEV-1 critical security incident?",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-007"
+      ],
+      "retrieved_doc_ids": [
+        "POL-007",
+        "POL-017"
+      ],
+      "citations": [
+        "POL-007"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "The target acknowledgment SLA for a SEV\u20111 (critical) security incident is **15 minutes**\u3010POL-007\u3011.",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=5",
+        "retrieve: rag_chunks=5 docs=['POL-007', 'POL-017']",
+        "act: drafted answer (len=98, citations=['POL-007'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-10",
+      "category": "policy_qa",
+      "question": "After how many consecutive inactive days are unused paid software licenses reclaimed?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-008"
+      ],
+      "retrieved_doc_ids": [
+        "POL-005",
+        "POL-008",
+        "POL-011",
+        "POL-019"
+      ],
+      "citations": [
+        "POL-008"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Unused paid software licenses are reclaimed after **60 consecutive calendar days** of zero login activity. Users receive a 7\u2011day Slack warning before the license is downgraded or revoked. [POL-008]",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-005', 'POL-008', 'POL-011', 'POL-019']",
+        "act: drafted answer (len=197, citations=['POL-008'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-11",
+      "category": "policy_qa",
+      "question": "How many business days per year may staff work internationally under Work from Anywhere?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-010"
+      ],
+      "retrieved_doc_ids": [
+        "POL-005",
+        "POL-010"
+      ],
+      "citations": [
+        "POL-010"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Full\u2011time employees may work remotely from an approved temporary international location for up to **20 business days per calendar year** under the Work from Anywhere policy. [POL-010]",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-005', 'POL-010']",
+        "act: drafted answer (len=244, citations=['POL-010'])",
+        "verify: FAILED (retry 1/2): The draft states that full\u2011time employees may work remotely from an approved temporary international location for up to 20 business days per calendar year and cites [POL-010]. However, the content of [POL-010] in the retrieved chunks does not contain this rule; it discusses home\u2011office stipends and fully remote work from a home location. The 20\u2011day rule appears in an unlabeled chunk that is not associated with any POL\u2011XXX ID. Therefore the factual claim is not directly supported by the cited document. To fix this, either cite the correct policy document that contains the 20\u2011day rule (if available) or remove the claim if no supporting policy exists. Ensure that every claim is backed by a specific, correctly cited policy chunk.",
+        "act: drafted answer (len=183, citations=['POL-010'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-12",
+      "category": "policy_qa",
+      "question": "How long must financial and tax records be retained?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-011"
+      ],
+      "retrieved_doc_ids": [
+        "POL-005",
+        "POL-011",
+        "POL-025"
+      ],
+      "citations": [
+        "POL-011"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Financial and tax records must be retained for **7 years** [POL-011].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=0",
+        "retrieve: rag_chunks=5 docs=['POL-005', 'POL-011', 'POL-025']",
+        "act: drafted answer (len=69, citations=['POL-011'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-13",
+      "category": "policy_qa",
+      "question": "What are the RPO and RTO targets for Tier-1 critical production services?",
+      "critical": true,
+      "passed": false,
+      "reasons": [
+        "intent mismatch: expected=policy_question, got=",
+        "answer missing required phrase: '5 minutes'",
+        "answer missing required phrase: '1 hour'",
+        "missing expected source citation: POL-018"
+      ],
+      "expected_intent": "policy_question",
+      "actual_intent": "",
+      "expected_sources": [
+        "POL-018"
+      ],
+      "retrieved_doc_ids": [],
+      "citations": [],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "",
+      "trace": [
+        "FATAL: ValueError: LLM output did not contain valid JSON object: "
+      ],
+      "error": "ValueError: LLM output did not contain valid JSON object: "
+    },
+    {
+      "id": "G-14",
+      "category": "policy_qa",
+      "question": "What is the annual L&D training budget for Engineering roles?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-020"
+      ],
+      "retrieved_doc_ids": [
+        "POL-006",
+        "POL-020"
+      ],
+      "citations": [
+        "POL-020"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "The annual Learning & Development (L&D) budget for Engineering roles is **USD\u202f2,000 per calendar year** [POL-020].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=0",
+        "retrieve: rag_chunks=5 docs=['POL-006', 'POL-020']",
+        "act: drafted answer (len=114, citations=['POL-020'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-15",
+      "category": "policy_qa",
+      "question": "How quickly must access be revoked for an involuntary termination?",
+      "critical": true,
+      "passed": false,
+      "reasons": [
+        "missing expected source citation: POL-025"
+      ],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-025"
+      ],
+      "retrieved_doc_ids": [
+        "POL-004",
+        "POL-005",
+        "POL-025"
+      ],
+      "citations": [
+        "POL-004"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Access must be revoked **within 15 minutes** of Human Resources notifying the Identity & Access Management team of an involuntary termination. This includes immediate removal of all digital and physical badge access and termination of active sessions. [POL-004]",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=0",
+        "retrieve: rag_chunks=5 docs=['POL-004', 'POL-005', 'POL-025']",
+        "act: drafted answer (len=261, citations=['POL-004'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-16",
+      "category": "ticket_actions",
+      "question": "Check the status of ticket TKT-1001.",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ticket_status",
+      "actual_intent": "ticket_status",
+      "expected_sources": [],
+      "retrieved_doc_ids": [],
+      "citations": [],
+      "expected_tool_calls": [
+        "get_ticket"
+      ],
+      "actual_tool_calls": [
+        "get_ticket"
+      ],
+      "tool_errors": [],
+      "draft_answer": "Ticket **TKT-1001** is currently **open**.  \n- **Priority:** P2  \n- **Type:** OFFBOARDING  \n- **Team:** Human Resources  \n- **Assignee:** Grace Okafor  \n- **Created:** 2026\u201109\u201125T04:47:00Z",
+      "trace": [
+        "classify: intent=ticket_status (confidence=1.00)",
+        "retrieve: skipped RAG (intent=ticket_status)",
+        "act: call get_ticket(TKT-1001) ok=True",
+        "act: drafted answer (len=188, citations=[])",
+        "verify: passed=True"
+      ],
+      "error": null
+    }
+  ]
+}

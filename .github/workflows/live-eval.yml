@@ -1,0 +1,49 @@
+name: Live Eval
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * 1" # Weekly on Monday at 06:00 UTC
+
+jobs:
+  live-eval:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        llm: [groq, gemini]
+    env:
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+      TICKETS_API_KEY: ci-live-tickets-key-placeholder
+      OAUTH_CLIENT_SECRET: ci-live-oauth-secret-placeholder
+      MCP_AUTH_TOKEN: ci-live-mcp-token-placeholder
+      PRIMARY_LLM: ${{ matrix.llm }}
+      GROQ_MODEL: openai/gpt-oss-20b
+      GEMINI_MODEL: gemini-3.5-flash-lite
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install -e . --no-deps
+
+      - name: Run live eval (${{ matrix.llm }})
+        run: |
+          python scripts/run_evals.py --mode live --llm ${{ matrix.llm }} --out-prefix eval_report_${{ matrix.llm }}
+
+      - name: Upload live eval artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-eval-${{ matrix.llm }}
+          path: |
+            results/eval_report_${{ matrix.llm }}.json
+            results/eval_report_${{ matrix.llm }}.md

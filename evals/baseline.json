@@ -1,0 +1,12 @@
+{
+  "pass_rate": 100.0,
+  "passed_cases": 45,
+  "total_cases": 45,
+  "critical_failures": [],
+  "mode": "replay",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rag_chunk_size": 500,
+  "source": "live_gemini_recorded_cassettes",
+  "note": "Recorded live against gemini-3.5-flash-lite across all 45 golden cases after fixing chunk truncation (200 -> 500 chars), classify/draft prompts, and golden substring bugs."
+}

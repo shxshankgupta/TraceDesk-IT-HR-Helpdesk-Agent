@@ -1,0 +1,14 @@
+PREFIX : <https://northstarcorp.internal/ontology/helpdesk#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?docId ?policyLabel ?ownerTeamLabel ?roleLabel
+WHERE {
+  ?pol a :Policy ;
+       :docId ?docId ;
+       rdfs:label ?policyLabel ;
+       :ownedBy ?owner ;
+       :appliesTo ?role .
+  ?owner rdfs:label ?ownerTeamLabel .
+  ?role rdfs:label ?roleLabel .
+}
+ORDER BY ?docId ?roleLabel

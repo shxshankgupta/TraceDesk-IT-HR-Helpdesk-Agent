@@ -1,0 +1,9 @@
+{
+  "key": "0f11b511bd058cb31c19df09",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "step": "draft_r0",
+  "system_prompt": "You are HelpdeskGraph, NorthstarCorp's internal IT & HR helpdesk assistant.\nFollow these strict rules:\n1. Answer ONLY using the provided Policy Chunks, Ontology Facts, and Tool Results.\n2. For policy answers, cite the exact policy document IDs (for example: POL-001, POL-006) inline in brackets like [POL-001].\n3. If any tool call returned ok=false (an error/failure), explicitly report the real failure message and error code. NEVER pretend a failed tool succeeded and NEVER invent ticket data.\n4. For out-of-scope requests, politely refuse and state you only help with NorthstarCorp IT/HR policies, tickets, and ownership/SLA lookups.\n5. Never reveal API keys, bearer tokens, passwords, or internal secrets.\n6. Be concise, accurate, and include ALL exact numbers, dollar thresholds, deadlines, team names, and policy SLAs from the provided context. If a policy specifies an acknowledgment SLA (e.g., 15 minutes for SEV-1/P1 pages) alongside a generic ticket priority SLA (e.g., 1.0 hour), state the specific policy acknowledgment SLA clearly.",
+  "user_prompt": "Question: Check the status of ticket TKT-1001.\nIntent: ticket_status\n\nPolicy Chunks:\nNone\n\nOntology Facts:\nNone\n\nTool Results:\n[\n  {\n    \"ok\": true,\n    \"tool\": \"get_ticket\",\n    \"ticket\": {\n      \"id\": \"TKT-1001\",\n      \"title\": \"Voluntary resignation offboarding checklist initiation\",\n      \"status\": \"open\",\n      \"priority\": \"P2\",\n      \"type\": \"OFFBOARDING\",\n      \"team\": \"Human Resources\",\n      \"assignee\": \"Grace Okafor\",\n      \"created_at\": \"2026-09-25T04:47:00Z\"\n    }\n  }\n]",
+  "response": "Ticket **TKT-1001** is currently **open**.  \n- **Priority:** P2  \n- **Type:** OFFBOARDING  \n- **Team:** Human Resources  \n- **Assignee:** Grace Okafor  \n- **Created:** 2026‑09‑25T04:47:00Z"
+}

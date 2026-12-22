@@ -1,0 +1,15 @@
+PREFIX : <https://northstarcorp.internal/ontology/helpdesk#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?systemLabel ?teamLabel ?escalationTeamLabel
+WHERE {
+  ?sys a :System ;
+       rdfs:label ?systemLabel ;
+       :ownedBy ?team .
+  ?team rdfs:label ?teamLabel .
+  OPTIONAL {
+    ?sys :escalatesTo ?esc .
+    ?esc rdfs:label ?escalationTeamLabel .
+  }
+}
+ORDER BY ?systemLabel

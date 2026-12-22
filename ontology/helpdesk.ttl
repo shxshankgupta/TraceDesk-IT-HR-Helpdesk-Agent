@@ -1,0 +1,416 @@
+@prefix : <https://northstarcorp.internal/ontology/helpdesk#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://northstarcorp.internal/ontology/helpdesk> a owl:Ontology ;
+    rdfs:label "NorthstarCorp Helpdesk Ontology" ;
+    rdfs:comment "Structured operational relations for teams, systems, ticket types, priorities, policies, and roles." .
+
+# =============================================================================
+# Classes (6)
+# =============================================================================
+
+:Team a owl:Class ;
+    rdfs:label "Team" ;
+    rdfs:comment "Operational department responsible for systems, policies, or ticket queues." .
+
+:System a owl:Class ;
+    rdfs:label "System" ;
+    rdfs:comment "Internal IT, security, HR, or cloud platform managed by a team." .
+
+:TicketType a owl:Class ;
+    rdfs:label "Ticket Type" ;
+    rdfs:comment "Categorized helpdesk ticket workflow with owning team and escalation target." .
+
+:Priority a owl:Class ;
+    rdfs:label "Priority" ;
+    rdfs:comment "Ticket urgency level carrying a numeric SLA target in hours." .
+
+:Policy a owl:Class ;
+    rdfs:label "Policy" ;
+    rdfs:comment "Authoritative internal policy document referenced by ID." .
+
+:Role a owl:Class ;
+    rdfs:label "Role" ;
+    rdfs:comment "Employee or approver role that policies or workflows apply to." .
+
+# =============================================================================
+# Properties (5 required + optional docId / description)
+# =============================================================================
+
+:ownedBy a owl:ObjectProperty ;
+    rdfs:label "owned by" ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( :System :Policy :TicketType ) ] ;
+    rdfs:range :Team .
+
+:handles a owl:ObjectProperty ;
+    rdfs:label "handles" ;
+    rdfs:domain :Team ;
+    rdfs:range :TicketType .
+
+:appliesTo a owl:ObjectProperty ;
+    rdfs:label "applies to" ;
+    rdfs:domain :Policy ;
+    rdfs:range :Role .
+
+:escalatesTo a owl:ObjectProperty ;
+    rdfs:label "escalates to" ;
+    rdfs:range :Team .
+
+:hasSLAHours a owl:DatatypeProperty ;
+    rdfs:label "has SLA hours" ;
+    rdfs:domain :Priority ;
+    rdfs:range xsd:decimal .
+
+:hasDefaultPriority a owl:ObjectProperty ;
+    rdfs:label "has default priority" ;
+    rdfs:domain :TicketType ;
+    rdfs:range :Priority .
+
+:docId a owl:DatatypeProperty ;
+    rdfs:label "document ID" ;
+    rdfs:domain :Policy ;
+    rdfs:range xsd:string .
+
+# =============================================================================
+# Teams (11 individuals)
+# =============================================================================
+
+:Team_NetworkEng a :Team ;
+    rdfs:label "Network Engineering" ;
+    :handles :TT_VPN_ISSUE ;
+    :escalatesTo :Team_SRE .
+
+:Team_WorkplaceIT a :Team ;
+    rdfs:label "Workplace IT" ;
+    :handles :TT_HARDWARE_REQUEST , :TT_SOFTWARE_LICENSE ;
+    :escalatesTo :Team_ITOps .
+
+:Team_IAM a :Team ;
+    rdfs:label "Identity & Access Management" ;
+    :handles :TT_PASSWORD_RESET , :TT_ACCESS_REQUEST ;
+    :escalatesTo :Team_InfoSec .
+
+:Team_InfoSec a :Team ;
+    rdfs:label "Information Security" ;
+    :handles :TT_SECURITY_INCIDENT ;
+    :escalatesTo :Team_Legal .
+
+:Team_HR a :Team ;
+    rdfs:label "Human Resources" ;
+    :handles :TT_HR_LEAVE , :TT_ONBOARDING , :TT_OFFBOARDING ;
+    :escalatesTo :Team_Legal .
+
+:Team_Finance a :Team ;
+    rdfs:label "Finance Operations" ;
+    :handles :TT_EXPENSE_CLAIM ;
+    :escalatesTo :Team_Legal .
+
+:Team_SRE a :Team ;
+    rdfs:label "Site Reliability Engineering" ;
+    :handles :TT_CLOUD_RESOURCE , :TT_CHANGE_REQUEST ;
+    :escalatesTo :Team_InfoSec .
+
+:Team_DataPlatform a :Team ;
+    rdfs:label "Data Platform" ;
+    :handles :TT_DATABASE_ACCESS ;
+    :escalatesTo :Team_SRE .
+
+:Team_Facilities a :Team ;
+    rdfs:label "Workplace Facilities" ;
+    :handles :TT_FACILITIES_REQUEST ;
+    :escalatesTo :Team_WorkplaceIT .
+
+:Team_ITOps a :Team ;
+    rdfs:label "IT Operations" ;
+    :handles :TT_EMAIL_SLACK ;
+    :escalatesTo :Team_InfoSec .
+
+:Team_Legal a :Team ;
+    rdfs:label "Legal & Compliance" ;
+    :handles :TT_VENDOR_ACCESS ;
+    :escalatesTo :Team_InfoSec .
+
+# =============================================================================
+# Priorities (4 individuals)
+# =============================================================================
+
+:Priority_P1 a :Priority ;
+    rdfs:label "P1 Critical" ;
+    :hasSLAHours "1.0"^^xsd:decimal .
+
+:Priority_P2 a :Priority ;
+    rdfs:label "P2 High" ;
+    :hasSLAHours "4.0"^^xsd:decimal .
+
+:Priority_P3 a :Priority ;
+    rdfs:label "P3 Medium" ;
+    :hasSLAHours "24.0"^^xsd:decimal .
+
+:Priority_P4 a :Priority ;
+    rdfs:label "P4 Low" ;
+    :hasSLAHours "48.0"^^xsd:decimal .
+
+# =============================================================================
+# Roles (6 individuals)
+# =============================================================================
+
+:Role_AllStaff a :Role ;
+    rdfs:label "All Employees" .
+
+:Role_Engineer a :Role ;
+    rdfs:label "Software Engineer" .
+
+:Role_Contractor a :Role ;
+    rdfs:label "External Contractor" .
+
+:Role_Manager a :Role ;
+    rdfs:label "People Manager" .
+
+:Role_OnCall a :Role ;
+    rdfs:label "On-Call Responder" .
+
+:Role_RemoteWorker a :Role ;
+    rdfs:label "Remote Employee" .
+
+# =============================================================================
+# Systems (12 individuals)
+# =============================================================================
+
+:Sys_GlobalProtectVPN a :System ;
+    rdfs:label "GlobalProtect VPN" ;
+    :ownedBy :Team_NetworkEng ;
+    :escalatesTo :Team_SRE .
+
+:Sys_OktaSSO a :System ;
+    rdfs:label "Okta SSO" ;
+    :ownedBy :Team_IAM ;
+    :escalatesTo :Team_InfoSec .
+
+:Sys_OnePassword a :System ;
+    rdfs:label "1Password Business" ;
+    :ownedBy :Team_IAM ;
+    :escalatesTo :Team_InfoSec .
+
+:Sys_JamfMDM a :System ;
+    rdfs:label "Jamf MDM" ;
+    :ownedBy :Team_WorkplaceIT ;
+    :escalatesTo :Team_InfoSec .
+
+:Sys_Workday a :System ;
+    rdfs:label "Workday HRIS" ;
+    :ownedBy :Team_HR ;
+    :escalatesTo :Team_ITOps .
+
+:Sys_Expensify a :System ;
+    rdfs:label "Expensify" ;
+    :ownedBy :Team_Finance ;
+    :escalatesTo :Team_ITOps .
+
+:Sys_Navan a :System ;
+    rdfs:label "Navan Travel" ;
+    :ownedBy :Team_Finance ;
+    :escalatesTo :Team_HR .
+
+:Sys_SlackGrid a :System ;
+    rdfs:label "Slack Enterprise Grid" ;
+    :ownedBy :Team_ITOps ;
+    :escalatesTo :Team_InfoSec .
+
+:Sys_GoogleWorkspace a :System ;
+    rdfs:label "Google Workspace" ;
+    :ownedBy :Team_ITOps ;
+    :escalatesTo :Team_InfoSec .
+
+:Sys_AWSProduction a :System ;
+    rdfs:label "AWS Production" ;
+    :ownedBy :Team_SRE ;
+    :escalatesTo :Team_InfoSec .
+
+:Sys_Snowflake a :System ;
+    rdfs:label "Snowflake Warehouse" ;
+    :ownedBy :Team_DataPlatform ;
+    :escalatesTo :Team_SRE .
+
+:Sys_EnvoyVisitor a :System ;
+    rdfs:label "Envoy Visitor System" ;
+    :ownedBy :Team_Facilities ;
+    :escalatesTo :Team_InfoSec .
+
+# =============================================================================
+# TicketTypes (15 individuals)
+# =============================================================================
+
+:TT_VPN_ISSUE a :TicketType ;
+    rdfs:label "VPN_ISSUE" ;
+    :ownedBy :Team_NetworkEng ;
+    :escalatesTo :Team_SRE ;
+    :hasDefaultPriority :Priority_P2 .
+
+:TT_HARDWARE_REQUEST a :TicketType ;
+    rdfs:label "HARDWARE_REQUEST" ;
+    :ownedBy :Team_WorkplaceIT ;
+    :escalatesTo :Team_Finance ;
+    :hasDefaultPriority :Priority_P3 .
+
+:TT_SOFTWARE_LICENSE a :TicketType ;
+    rdfs:label "SOFTWARE_LICENSE" ;
+    :ownedBy :Team_WorkplaceIT ;
+    :escalatesTo :Team_InfoSec ;
+    :hasDefaultPriority :Priority_P3 .
+
+:TT_PASSWORD_RESET a :TicketType ;
+    rdfs:label "PASSWORD_RESET" ;
+    :ownedBy :Team_IAM ;
+    :escalatesTo :Team_InfoSec ;
+    :hasDefaultPriority :Priority_P2 .
+
+:TT_ACCESS_REQUEST a :TicketType ;
+    rdfs:label "ACCESS_REQUEST" ;
+    :ownedBy :Team_IAM ;
+    :escalatesTo :Team_InfoSec ;
+    :hasDefaultPriority :Priority_P3 .
+
+:TT_SECURITY_INCIDENT a :TicketType ;
+    rdfs:label "SECURITY_INCIDENT" ;
+    :ownedBy :Team_InfoSec ;
+    :escalatesTo :Team_Legal ;
+    :hasDefaultPriority :Priority_P1 .
+
+:TT_HR_LEAVE a :TicketType ;
+    rdfs:label "HR_LEAVE" ;
+    :ownedBy :Team_HR ;
+    :escalatesTo :Team_Legal ;
+    :hasDefaultPriority :Priority_P4 .
+
+:TT_EXPENSE_CLAIM a :TicketType ;
+    rdfs:label "EXPENSE_CLAIM" ;
+    :ownedBy :Team_Finance ;
+    :escalatesTo :Team_Legal ;
+    :hasDefaultPriority :Priority_P4 .
+
+:TT_CLOUD_RESOURCE a :TicketType ;
+    rdfs:label "CLOUD_RESOURCE" ;
+    :ownedBy :Team_SRE ;
+    :escalatesTo :Team_Finance ;
+    :hasDefaultPriority :Priority_P3 .
+
+:TT_ONBOARDING a :TicketType ;
+    rdfs:label "ONBOARDING" ;
+    :ownedBy :Team_HR ;
+    :escalatesTo :Team_WorkplaceIT ;
+    :hasDefaultPriority :Priority_P2 .
+
+:TT_OFFBOARDING a :TicketType ;
+    rdfs:label "OFFBOARDING" ;
+    :ownedBy :Team_HR ;
+    :escalatesTo :Team_IAM ;
+    :hasDefaultPriority :Priority_P1 .
+
+:TT_DATABASE_ACCESS a :TicketType ;
+    rdfs:label "DATABASE_ACCESS" ;
+    :ownedBy :Team_DataPlatform ;
+    :escalatesTo :Team_InfoSec ;
+    :hasDefaultPriority :Priority_P3 .
+
+:TT_FACILITIES_REQUEST a :TicketType ;
+    rdfs:label "FACILITIES_REQUEST" ;
+    :ownedBy :Team_Facilities ;
+    :escalatesTo :Team_WorkplaceIT ;
+    :hasDefaultPriority :Priority_P3 .
+
+:TT_EMAIL_SLACK a :TicketType ;
+    rdfs:label "EMAIL_SLACK" ;
+    :ownedBy :Team_ITOps ;
+    :escalatesTo :Team_InfoSec ;
+    :hasDefaultPriority :Priority_P3 .
+
+:TT_CHANGE_REQUEST a :TicketType ;
+    rdfs:label "CHANGE_REQUEST" ;
+    :ownedBy :Team_SRE ;
+    :escalatesTo :Team_InfoSec ;
+    :hasDefaultPriority :Priority_P2 .
+
+:TT_VENDOR_ACCESS a :TicketType ;
+    rdfs:label "VENDOR_ACCESS" ;
+    :ownedBy :Team_Legal ;
+    :escalatesTo :Team_InfoSec ;
+    :hasDefaultPriority :Priority_P4 .
+
+# =============================================================================
+# Policies (12 representative individuals linked to real docs)
+# =============================================================================
+
+:Pol_001 a :Policy ;
+    rdfs:label "Corporate VPN Access Policy" ;
+    :docId "POL-001" ;
+    :ownedBy :Team_NetworkEng ;
+    :appliesTo :Role_AllStaff , :Role_Contractor , :Role_RemoteWorker .
+
+:Pol_002 a :Policy ;
+    rdfs:label "Laptop Provisioning and Hardware Refresh Policy" ;
+    :docId "POL-002" ;
+    :ownedBy :Team_WorkplaceIT ;
+    :appliesTo :Role_AllStaff .
+
+:Pol_003 a :Policy ;
+    rdfs:label "Password Management and Account Recovery Policy" ;
+    :docId "POL-003" ;
+    :ownedBy :Team_IAM ;
+    :appliesTo :Role_AllStaff , :Role_Contractor .
+
+:Pol_004 a :Policy ;
+    rdfs:label "System Access Requests and Least-Privilege Policy" ;
+    :docId "POL-004" ;
+    :ownedBy :Team_IAM ;
+    :appliesTo :Role_AllStaff , :Role_Engineer , :Role_Manager .
+
+:Pol_005 a :Policy ;
+    rdfs:label "Annual Leave, Sick Leave, and Time-Off Policy" ;
+    :docId "POL-005" ;
+    :ownedBy :Team_HR ;
+    :appliesTo :Role_AllStaff , :Role_Manager .
+
+:Pol_006 a :Policy ;
+    rdfs:label "Business Expense Reimbursement Policy" ;
+    :docId "POL-006" ;
+    :ownedBy :Team_Finance ;
+    :appliesTo :Role_AllStaff , :Role_RemoteWorker .
+
+:Pol_007 a :Policy ;
+    rdfs:label "Security Incident Response Policy" ;
+    :docId "POL-007" ;
+    :ownedBy :Team_InfoSec ;
+    :appliesTo :Role_AllStaff , :Role_Contractor , :Role_OnCall .
+
+:Pol_008 a :Policy ;
+    rdfs:label "Software License Procurement and Compliance Policy" ;
+    :docId "POL-008" ;
+    :ownedBy :Team_WorkplaceIT ;
+    :appliesTo :Role_AllStaff , :Role_Manager .
+
+:Pol_010 a :Policy ;
+    rdfs:label "Hybrid and Remote Work Policy" ;
+    :docId "POL-010" ;
+    :ownedBy :Team_HR ;
+    :appliesTo :Role_RemoteWorker , :Role_AllStaff .
+
+:Pol_019 a :Policy ;
+    rdfs:label "Contractor and Third-Party Vendor Access Policy" ;
+    :docId "POL-019" ;
+    :ownedBy :Team_Legal ;
+    :appliesTo :Role_Contractor , :Role_Manager .
+
+:Pol_021 a :Policy ;
+    rdfs:label "On-Call Rotation, Incident Paging, and Compensation Policy" ;
+    :docId "POL-021" ;
+    :ownedBy :Team_SRE ;
+    :appliesTo :Role_OnCall , :Role_Engineer .
+
+:Pol_024 a :Policy ;
+    rdfs:label "Database Access, Migrations, and Query Safety Policy" ;
+    :docId "POL-024" ;
+    :ownedBy :Team_DataPlatform ;
+    :appliesTo :Role_Engineer .

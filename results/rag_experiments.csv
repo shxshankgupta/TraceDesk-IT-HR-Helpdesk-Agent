@@ -1,0 +1,7 @@
+embedding_model,chunk_size,overlap_chars,num_chunks,hit_at_1,hit_at_3,mrr,avg_latency_ms
+sentence-transformers/all-MiniLM-L6-v2,200,20,356,0.975,1.0,0.9875,12.17
+sentence-transformers/all-MiniLM-L6-v2,500,50,147,0.925,1.0,0.9625,13.21
+sentence-transformers/all-MiniLM-L6-v2,1000,100,78,0.925,1.0,0.9625,12.54
+BAAI/bge-small-en-v1.5,200,20,356,0.925,1.0,0.9583,23.22
+BAAI/bge-small-en-v1.5,500,50,147,0.9,1.0,0.9458,23.16
+BAAI/bge-small-en-v1.5,1000,100,78,0.925,1.0,0.9583,20.52

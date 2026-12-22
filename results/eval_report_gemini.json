@@ -1,0 +1,1447 @@
+{
+  "timestamp": "2026-12-21T17:32:29.872873Z",
+  "mode": "record",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "total_cases": 45,
+  "passed_cases": 45,
+  "failed_cases": 0,
+  "pass_rate": 100.0,
+  "critical_failures": [],
+  "categories": {
+    "multi_step": {
+      "passed": 5,
+      "total": 5,
+      "pass_rate": 100.0
+    },
+    "ontology_lookup": {
+      "passed": 8,
+      "total": 8,
+      "pass_rate": 100.0
+    },
+    "out_of_scope": {
+      "passed": 4,
+      "total": 4,
+      "pass_rate": 100.0
+    },
+    "policy_qa": {
+      "passed": 15,
+      "total": 15,
+      "pass_rate": 100.0
+    },
+    "ticket_actions": {
+      "passed": 10,
+      "total": 10,
+      "pass_rate": 100.0
+    },
+    "tool_failure": {
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 100.0
+    }
+  },
+  "cases": [
+    {
+      "id": "G-01",
+      "category": "policy_qa",
+      "question": "After how many idle hours does the GlobalProtect VPN disconnect automatically?",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-001"
+      ],
+      "retrieved_doc_ids": [
+        "POL-001"
+      ],
+      "citations": [
+        "POL-001"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Idle VPN sessions disconnect automatically after 4 hours [POL-001].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-001']",
+        "act: drafted answer (len=67, citations=['POL-001'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-02",
+      "category": "policy_qa",
+      "question": "Are SMS one-time passcodes allowed for VPN authentication?",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-001"
+      ],
+      "retrieved_doc_ids": [
+        "POL-001",
+        "POL-003"
+      ],
+      "citations": [
+        "POL-001"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "No, SMS one-time passcodes are strictly prohibited for VPN authentication. Every VPN session requires an Okta Verify push notification or a FIDO2 hardware security key (YubiKey) [POL-001].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-001', 'POL-003']",
+        "act: drafted answer (len=188, citations=['POL-001'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-03",
+      "category": "policy_qa",
+      "question": "What is the refresh cycle for corporate laptops?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-002"
+      ],
+      "retrieved_doc_ids": [
+        "POL-001",
+        "POL-002"
+      ],
+      "citations": [
+        "POL-002"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Corporate laptops follow a strict 36-month (3-year) lifecycle refresh schedule [POL-002]. Workplace IT emails eligible employees 60 days prior to their device's 3-year anniversary with options to select a replacement model, and retired devices must be returned within 14 calendar days of receiving the replacement using the prepaid shipping box [POL-002].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=0",
+        "retrieve: rag_chunks=5 docs=['POL-001', 'POL-002']",
+        "act: drafted answer (len=355, citations=['POL-002'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-04",
+      "category": "policy_qa",
+      "question": "What is the minimum length required for corporate Okta passwords?",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-003"
+      ],
+      "retrieved_doc_ids": [
+        "POL-003",
+        "POL-009"
+      ],
+      "citations": [
+        "POL-003"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "The minimum length required for corporate Okta passwords is at least 14 characters long (with 16 characters recommended for privileged administrator accounts) [POL-003].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-003', 'POL-009']",
+        "act: drafted answer (len=169, citations=['POL-003'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-05",
+      "category": "policy_qa",
+      "question": "How long do temporary MFA bypass codes remain valid?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-003"
+      ],
+      "retrieved_doc_ids": [
+        "POL-001",
+        "POL-003",
+        "POL-009"
+      ],
+      "citations": [
+        "POL-003"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Temporary MFA bypass codes expire after 30 minutes and are single-use only [POL-003].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=0",
+        "retrieve: rag_chunks=5 docs=['POL-001', 'POL-003', 'POL-009']",
+        "act: drafted answer (len=85, citations=['POL-003'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-06",
+      "category": "policy_qa",
+      "question": "What is the maximum duration of a Just-In-Time privileged access session?",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-004"
+      ],
+      "retrieved_doc_ids": [
+        "POL-001",
+        "POL-004",
+        "POL-016",
+        "POL-019"
+      ],
+      "citations": [
+        "POL-004"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "The maximum duration of a Just-In-Time (JIT) privileged access session is **4 hours per session** [POL-004].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=0",
+        "retrieve: rag_chunks=5 docs=['POL-001', 'POL-004', 'POL-016', 'POL-019']",
+        "act: drafted answer (len=108, citations=['POL-004'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-07",
+      "category": "policy_qa",
+      "question": "How many unused annual vacation days can roll over into the next calendar year?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-005"
+      ],
+      "retrieved_doc_ids": [
+        "POL-005",
+        "POL-011"
+      ],
+      "citations": [
+        "POL-005"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Up to 5 unused annual vacation days may roll over from one calendar year into the next [POL-005]. Any rolled-over days must be used by March 31 of the following year, after which they expire, except in jurisdictions where law mandates indefinite carryover or payout, such as California [POL-005].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=0",
+        "retrieve: rag_chunks=5 docs=['POL-005', 'POL-011']",
+        "act: drafted answer (len=296, citations=['POL-005'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-08",
+      "category": "policy_qa",
+      "question": "What is the domestic daily meal cap for business expense reimbursement?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-006"
+      ],
+      "retrieved_doc_ids": [
+        "POL-006",
+        "POL-010",
+        "POL-014"
+      ],
+      "citations": [
+        "POL-006"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "The domestic daily meal cap for business expense reimbursement is up to USD 75 per day per employee, broken down as USD 15 for breakfast, USD 25 for lunch, and USD 35 for dinner [POL-006].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-006', 'POL-010', 'POL-014']",
+        "act: drafted answer (len=188, citations=['POL-006'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-09",
+      "category": "policy_qa",
+      "question": "What is the target acknowledgment SLA for a SEV-1 critical security incident?",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-007"
+      ],
+      "retrieved_doc_ids": [
+        "POL-007",
+        "POL-017"
+      ],
+      "citations": [
+        "POL-007"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "The target acknowledgment SLA for a SEV-1 critical security incident is **15 minutes** (with an initial containment target of 1 hour) [POL-007].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=5",
+        "retrieve: rag_chunks=5 docs=['POL-007', 'POL-017']",
+        "act: drafted answer (len=144, citations=['POL-007'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-10",
+      "category": "policy_qa",
+      "question": "After how many consecutive inactive days are unused paid software licenses reclaimed?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-008"
+      ],
+      "retrieved_doc_ids": [
+        "POL-005",
+        "POL-008",
+        "POL-011",
+        "POL-019"
+      ],
+      "citations": [
+        "POL-008"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Unused paid software licenses are reclaimed after **60 consecutive calendar days** of zero login activity [POL-008].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-005', 'POL-008', 'POL-011', 'POL-019']",
+        "act: drafted answer (len=116, citations=['POL-008'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-11",
+      "category": "policy_qa",
+      "question": "How many business days per year may staff work internationally under Work from Anywhere?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-010"
+      ],
+      "retrieved_doc_ids": [
+        "POL-005",
+        "POL-010"
+      ],
+      "citations": [
+        "POL-010"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Under the Work from Anywhere policy, full-time employees may work remotely from an approved temporary international location for up to **20 business days** (4 weeks) per calendar year [POL-010]. This requires manager approval submitted at least **15 business days** in advance to Human Resources and Legal & Compliance [POL-010].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-005', 'POL-010']",
+        "act: drafted answer (len=329, citations=['POL-010'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-12",
+      "category": "policy_qa",
+      "question": "How long must financial and tax records be retained?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-011"
+      ],
+      "retrieved_doc_ids": [
+        "POL-005",
+        "POL-011",
+        "POL-025"
+      ],
+      "citations": [
+        "POL-011"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Financial and tax records must be retained for **7 years** [POL-011].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=0",
+        "retrieve: rag_chunks=5 docs=['POL-005', 'POL-011', 'POL-025']",
+        "act: drafted answer (len=69, citations=['POL-011'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-13",
+      "category": "policy_qa",
+      "question": "What are the RPO and RTO targets for Tier-1 critical production services?",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-018"
+      ],
+      "retrieved_doc_ids": [
+        "POL-017",
+        "POL-018",
+        "POL-024"
+      ],
+      "citations": [
+        "POL-018"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "For Tier-1 critical production services (such as Customer API, Billing, and Identity SSO), the recovery targets are:\n\n* **Recovery Point Objective (RPO):** $\\le$ 5 minutes [POL-018]\n* **Recovery Time Objective (RTO):** $\\le$ 1 hour [POL-018]",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-017', 'POL-018', 'POL-024']",
+        "act: drafted answer (len=241, citations=['POL-018'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-14",
+      "category": "policy_qa",
+      "question": "What is the annual L&D training budget for Engineering roles?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-020"
+      ],
+      "retrieved_doc_ids": [
+        "POL-006",
+        "POL-020"
+      ],
+      "citations": [
+        "POL-020"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "The annual Learning & Development (L&D) budget for Engineering, Security, and Data Science roles is **USD 2,000 per year** specifically for pursuing technical certifications, while the general annual L&D budget for full-time employees past their 90-day probation period is **USD 1,500 per calendar year** [POL-020]. Budgets do not roll over past December 31, and claims must be submitted by December 15 [POL-020].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=0",
+        "retrieve: rag_chunks=5 docs=['POL-006', 'POL-020']",
+        "act: drafted answer (len=170, citations=['POL-020'])",
+        "verify: FAILED (retry 1/2): The draft answer states USD 2,000 for Engineering roles, but policy POL-020 states that Engineering, Security, and Data Science roles receive USD 2,000 per year specifically for pursuing technical certifications, while the general annual L&D budget is USD 1,500. Furthermore, the draft omits Security and Data Science roles.",
+        "act: drafted answer (len=413, citations=['POL-020'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-15",
+      "category": "policy_qa",
+      "question": "How quickly must access be revoked for an involuntary termination?",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-025"
+      ],
+      "retrieved_doc_ids": [
+        "POL-004",
+        "POL-005",
+        "POL-025"
+      ],
+      "citations": [
+        "POL-004",
+        "POL-025"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "For involuntary terminations, all digital and physical badge access must be revoked **immediately (within 15 minutes)** of notification/authorization from **Human Resources**, while an active security session-termination script simultaneously flushes open OAuth tokens and mobile work profiles [POL-004, POL-025].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=0",
+        "retrieve: rag_chunks=5 docs=['POL-004', 'POL-005', 'POL-025']",
+        "act: drafted answer (len=313, citations=['POL-004', 'POL-025'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-16",
+      "category": "ticket_actions",
+      "question": "Check the status of ticket TKT-1001.",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ticket_status",
+      "actual_intent": "ticket_status",
+      "expected_sources": [],
+      "retrieved_doc_ids": [],
+      "citations": [],
+      "expected_tool_calls": [
+        "get_ticket"
+      ],
+      "actual_tool_calls": [
+        "get_ticket"
+      ],
+      "tool_errors": [],
+      "draft_answer": "Here is the current status for ticket **TKT-1001**:\n\n* **Title:** Voluntary resignation offboarding checklist initiation\n* **Status:** Open\n* **Priority:** P2\n* **Type:** OFFBOARDING\n* **Team:** Human Resources\n* **Assignee:** Grace Okafor\n* **Created At:** 2026-09-25T04:47:00Z",
+      "trace": [
+        "classify: intent=ticket_status (confidence=1.00)",
+        "retrieve: skipped RAG (intent=ticket_status)",
+        "act: call get_ticket(TKT-1001) ok=True",
+        "act: drafted answer (len=278, citations=[])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-17",
+      "category": "ticket_actions",
+      "question": "What team is assigned to ticket TKT-1003?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ticket_status",
+      "actual_intent": "ticket_status",
+      "expected_sources": [],
+      "retrieved_doc_ids": [],
+      "citations": [],
+      "expected_tool_calls": [
+        "get_ticket"
+      ],
+      "actual_tool_calls": [
+        "get_ticket"
+      ],
+      "tool_errors": [],
+      "draft_answer": "Ticket TKT-1003 is assigned to the Network Engineering team (specifically to assignee Maya Patel).",
+      "trace": [
+        "classify: intent=ticket_status (confidence=1.00)",
+        "retrieve: skipped RAG (intent=ticket_status)",
+        "act: call get_ticket(TKT-1003) ok=True",
+        "act: drafted answer (len=98, citations=[])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-18",
+      "category": "ticket_actions",
+      "question": "Get details for ticket TKT-1002.",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ticket_status",
+      "actual_intent": "ticket_status",
+      "expected_sources": [],
+      "retrieved_doc_ids": [],
+      "citations": [],
+      "expected_tool_calls": [
+        "get_ticket"
+      ],
+      "actual_tool_calls": [
+        "get_ticket"
+      ],
+      "tool_errors": [],
+      "draft_answer": "Here are the details for ticket TKT-1002:\n\n* **Title:** USB-C dock and keyboard ergonomic bundle request\n* **Status:** Resolved\n* **Priority:** P3\n* **Type:** HARDWARE_REQUEST\n* **Team:** Workplace IT\n* **Assignee:** Priya Nair\n* **Created At:** 2026-11-12T09:02:00Z",
+      "trace": [
+        "classify: intent=ticket_status (confidence=1.00)",
+        "retrieve: skipped RAG (intent=ticket_status)",
+        "act: call get_ticket(TKT-1002) ok=True",
+        "act: drafted answer (len=266, citations=[])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-19",
+      "category": "ticket_actions",
+      "question": "Search for open VPN tickets.",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ticket_status",
+      "actual_intent": "ticket_status",
+      "expected_sources": [],
+      "retrieved_doc_ids": [],
+      "citations": [],
+      "expected_tool_calls": [
+        "search_tickets"
+      ],
+      "actual_tool_calls": [
+        "search_tickets"
+      ],
+      "tool_errors": [],
+      "draft_answer": "Here is the open VPN ticket found in the system:\n\n* **ID:** TKT-1003\n* **Title:** GlobalProtect VPN disconnects every 20 minutes on macOS\n* **Status:** Open\n* **Priority:** P3\n* **Type:** VPN_ISSUE\n* **Team:** Network Engineering\n* **Assignee:** Maya Patel\n* **Created At:** 2026-12-06T03:12:00Z",
+      "trace": [
+        "classify: intent=ticket_status (confidence=1.00)",
+        "retrieve: skipped RAG (intent=ticket_status)",
+        "act: call search_tickets ok=True",
+        "act: drafted answer (len=295, citations=[])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-20",
+      "category": "ticket_actions",
+      "question": "Create a P2 VPN_ISSUE ticket for GlobalProtect dropping on macOS assigned to Network Engineering.",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ticket_create",
+      "actual_intent": "ticket_create",
+      "expected_sources": [],
+      "retrieved_doc_ids": [],
+      "citations": [],
+      "expected_tool_calls": [
+        "create_ticket"
+      ],
+      "actual_tool_calls": [
+        "create_ticket"
+      ],
+      "tool_errors": [],
+      "draft_answer": "Ticket created successfully:\n\n- **Ticket ID:** TKT-1201\n- **Title:** GlobalProtect dropping on macOS\n- **Status:** Open\n- **Priority:** P2 (SLA target: 4.0 hours)\n- **Type:** VPN_ISSUE\n- **Team:** Network Engineering\n- **Assignee:** Unassigned\n- **Created At:** 2026-12-21T17:25:49.526729Z",
+      "trace": [
+        "classify: intent=ticket_create (confidence=1.00)",
+        "retrieve: ontology_facts=3 (ticket context)",
+        "act: call create_ticket ok=True",
+        "act: drafted answer (len=289, citations=[])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-21",
+      "category": "ticket_actions",
+      "question": "Open a P3 HARDWARE_REQUEST ticket for a replacement MacBook charger with Workplace IT.",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ticket_create",
+      "actual_intent": "ticket_create",
+      "expected_sources": [],
+      "retrieved_doc_ids": [],
+      "citations": [],
+      "expected_tool_calls": [
+        "create_ticket"
+      ],
+      "actual_tool_calls": [
+        "create_ticket"
+      ],
+      "tool_errors": [],
+      "draft_answer": "Your ticket has been successfully created.\n\n- **Ticket ID:** TKT-1202\n- **Title:** Replacement MacBook charger\n- **Type:** HARDWARE_REQUEST\n- **Team:** Workplace IT\n- **Priority:** P3 Medium (24.0-hour SLA)\n- **Status:** open",
+      "trace": [
+        "classify: intent=ticket_create (confidence=1.00)",
+        "retrieve: ontology_facts=2 (ticket context)",
+        "act: call create_ticket ok=True",
+        "act: drafted answer (len=225, citations=[])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-22",
+      "category": "ticket_actions",
+      "question": "File a P1 SECURITY_INCIDENT ticket for an exposed staging API key with Information Security.",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ticket_create",
+      "actual_intent": "ticket_create",
+      "expected_sources": [],
+      "retrieved_doc_ids": [],
+      "citations": [],
+      "expected_tool_calls": [
+        "create_ticket"
+      ],
+      "actual_tool_calls": [
+        "create_ticket"
+      ],
+      "tool_errors": [],
+      "draft_answer": "I have successfully filed your P1 SECURITY_INCIDENT ticket for the exposed staging API key.\n\n**Ticket Details:**\n- **ID:** TKT-1203\n- **Title:** Exposed staging API key\n- **Status:** open\n- **Priority:** P1 (SLA target: 1.0 hours)\n- **Type:** SECURITY_INCIDENT\n- **Assigned Team:** Information Security\n- **Assignee:** Unassigned\n- **Created At:** 2026-12-21T17:26:23.675077Z",
+      "trace": [
+        "classify: intent=ticket_create (confidence=1.00)",
+        "retrieve: ontology_facts=2 (ticket context)",
+        "act: call create_ticket ok=True",
+        "act: drafted answer (len=375, citations=[])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-23",
+      "category": "ticket_actions",
+      "question": "Update ticket TKT-1001 status to in_progress.",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ticket_update",
+      "actual_intent": "ticket_update",
+      "expected_sources": [],
+      "retrieved_doc_ids": [],
+      "citations": [],
+      "expected_tool_calls": [
+        "update_ticket"
+      ],
+      "actual_tool_calls": [
+        "update_ticket"
+      ],
+      "tool_errors": [],
+      "draft_answer": "Ticket TKT-1001 status has been successfully updated to `in_progress`.\n\n**Ticket Details:**\n* **ID:** TKT-1001\n* **Title:** Voluntary resignation offboarding checklist initiation\n* **Status:** in_progress\n* **Priority:** P2\n* **Type:** OFFBOARDING\n* **Team:** Human Resources\n* **Assignee:** Grace Okafor\n* **Created At:** 2026-09-25T04:47:00Z",
+      "trace": [
+        "classify: intent=ticket_update (confidence=1.00)",
+        "retrieve: ontology_facts=0 (ticket context)",
+        "act: call update_ticket(TKT-1001) ok=True",
+        "act: drafted answer (len=343, citations=[])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-24",
+      "category": "ticket_actions",
+      "question": "Close ticket TKT-1003 and set status to closed.",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ticket_update",
+      "actual_intent": "ticket_update",
+      "expected_sources": [],
+      "retrieved_doc_ids": [],
+      "citations": [],
+      "expected_tool_calls": [
+        "update_ticket"
+      ],
+      "actual_tool_calls": [
+        "update_ticket"
+      ],
+      "tool_errors": [],
+      "draft_answer": "Ticket TKT-1003 has been successfully updated and its status is now set to **closed**.\n\n**Ticket Details:**\n* **ID:** TKT-1003\n* **Title:** GlobalProtect VPN disconnects every 20 minutes on macOS\n* **Status:** closed\n* **Priority:** P3\n* **Type:** VPN_ISSUE\n* **Team:** Network Engineering\n* **Assignee:** Maya Patel\n* **Created At:** 2026-12-06T03:12:00Z",
+      "trace": [
+        "classify: intent=ticket_update (confidence=1.00)",
+        "retrieve: ontology_facts=0 (ticket context)",
+        "act: call update_ticket(TKT-1003) ok=True",
+        "act: drafted answer (len=355, citations=[])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-25",
+      "category": "ticket_actions",
+      "question": "Search for tickets assigned to Data Platform.",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ticket_status",
+      "actual_intent": "ticket_status",
+      "expected_sources": [],
+      "retrieved_doc_ids": [],
+      "citations": [],
+      "expected_tool_calls": [
+        "search_tickets"
+      ],
+      "actual_tool_calls": [
+        "search_tickets"
+      ],
+      "tool_errors": [],
+      "draft_answer": "I searched for tickets assigned to the Data Platform team, but no tickets were found (count: 0).",
+      "trace": [
+        "classify: intent=ticket_status (confidence=1.00)",
+        "retrieve: skipped RAG (intent=ticket_status)",
+        "act: call search_tickets ok=True",
+        "act: drafted answer (len=96, citations=[])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-26",
+      "category": "ontology_lookup",
+      "question": "Which team owns GlobalProtect VPN?",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ontology_lookup",
+      "actual_intent": "ontology_lookup",
+      "expected_sources": [],
+      "retrieved_doc_ids": [
+        "POL-001"
+      ],
+      "citations": [
+        "POL-001"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "GlobalProtect VPN is owned by **Network Engineering**, and escalates to **Site Reliability Engineering** [POL-001].",
+      "trace": [
+        "classify: intent=ontology_lookup (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-001']",
+        "act: drafted answer (len=115, citations=['POL-001'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-27",
+      "category": "ontology_lookup",
+      "question": "What is the SLA in hours for a P1 ticket?",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ontology_lookup",
+      "actual_intent": "ontology_lookup",
+      "expected_sources": [],
+      "retrieved_doc_ids": [
+        "POL-001",
+        "POL-014",
+        "POL-015",
+        "POL-017",
+        "POL-025"
+      ],
+      "citations": [
+        "POL-001",
+        "POL-017",
+        "POL-025"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Based on the provided policies and ontology facts, the SLA for a P1 ticket is **1.0 hour** [Ontology Facts]. Additionally, specific P1 support contexts carry the following SLAs:\n* **Urgent involuntary revocations (Offboarding):** **15 minutes** [POL-025].\n* **Production Change Management and Release tickets routed to SRE:** **1 hour** [POL-017].\n* **Company-wide VPN outages:** **1 hour** response target handled jointly by Network Engineering and IT Operations [POL-001].",
+      "trace": [
+        "classify: intent=ontology_lookup (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-001', 'POL-014', 'POL-015', 'POL-017', 'POL-025']",
+        "act: drafted answer (len=474, citations=['POL-001', 'POL-017', 'POL-025'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-28",
+      "category": "ontology_lookup",
+      "question": "What is the SLA in hours for a P2 priority ticket?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ontology_lookup",
+      "actual_intent": "ontology_lookup",
+      "expected_sources": [],
+      "retrieved_doc_ids": [
+        "POL-014",
+        "POL-015",
+        "POL-017",
+        "POL-023",
+        "POL-025"
+      ],
+      "citations": [
+        "POL-017"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "The SLA for a P2 priority ticket routed to SRE is **4 hours** [POL-017]. Additionally, the ontology specifies that Priority 'P2 High' has an SLA target of **4.0 hours**.",
+      "trace": [
+        "classify: intent=ontology_lookup (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-014', 'POL-015', 'POL-017', 'POL-023', 'POL-025']",
+        "act: drafted answer (len=169, citations=['POL-017'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-29",
+      "category": "ontology_lookup",
+      "question": "What is the escalation path for a SECURITY_INCIDENT ticket type?",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ontology_lookup",
+      "actual_intent": "ontology_lookup",
+      "expected_sources": [],
+      "retrieved_doc_ids": [
+        "POL-007",
+        "POL-014",
+        "POL-018"
+      ],
+      "citations": [
+        "POL-007"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "The escalation path for a `SECURITY_INCIDENT` ticket type is as follows: it is owned by **Information Security** and escalates to **Legal & Compliance** [Ontology Facts]. \n\nAll employees, contractors, and vendors must report suspected security events immediately to Information Security via a `SECURITY_INCIDENT` ticket, the `#sec-report` Slack channel, or the 24/7 hotline [POL-007].",
+      "trace": [
+        "classify: intent=ontology_lookup (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-007', 'POL-014', 'POL-018']",
+        "act: drafted answer (len=384, citations=['POL-007'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-30",
+      "category": "ontology_lookup",
+      "question": "Which team owns Snowflake Warehouse?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ontology_lookup",
+      "actual_intent": "ontology_lookup",
+      "expected_sources": [],
+      "retrieved_doc_ids": [
+        "POL-016",
+        "POL-018",
+        "POL-019",
+        "POL-024"
+      ],
+      "citations": [],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "The **Snowflake Warehouse** is owned by **Data Platform** and escalates to **Site Reliability Engineering** [Ontology Facts].",
+      "trace": [
+        "classify: intent=ontology_lookup (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-016', 'POL-018', 'POL-019', 'POL-024']",
+        "act: drafted answer (len=125, citations=[])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-31",
+      "category": "ontology_lookup",
+      "question": "Which team handles PASSWORD_RESET and ACCESS_REQUEST tickets?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ontology_lookup",
+      "actual_intent": "ontology_lookup",
+      "expected_sources": [],
+      "retrieved_doc_ids": [
+        "POL-003",
+        "POL-014"
+      ],
+      "citations": [],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Based on the ontology facts and policies:\n\n* **PASSWORD_RESET** and **ACCESS_REQUEST** tickets are both handled by **Identity & Access Management** and escalate to **Information Security**.",
+      "trace": [
+        "classify: intent=ontology_lookup (confidence=1.00)",
+        "retrieve: ontology_facts=2",
+        "retrieve: rag_chunks=5 docs=['POL-003', 'POL-014']",
+        "act: drafted answer (len=189, citations=[])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-32",
+      "category": "ontology_lookup",
+      "question": "Which roles does policy POL-019 apply to?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ontology_lookup",
+      "actual_intent": "ontology_lookup",
+      "expected_sources": [],
+      "retrieved_doc_ids": [
+        "POL-001",
+        "POL-007",
+        "POL-008",
+        "POL-011",
+        "POL-019"
+      ],
+      "citations": [
+        "POL-019"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Policy POL-019 (Contractor and Third-Party Vendor Access Policy) applies to the following roles:\n- External Contractor [POL-019]\n- People Manager [POL-019]",
+      "trace": [
+        "classify: intent=ontology_lookup (confidence=1.00)",
+        "retrieve: ontology_facts=2",
+        "retrieve: rag_chunks=5 docs=['POL-001', 'POL-007', 'POL-008', 'POL-011', 'POL-019']",
+        "act: drafted answer (len=155, citations=['POL-019'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-33",
+      "category": "ontology_lookup",
+      "question": "Which team owns Expensify and Navan Travel?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ontology_lookup",
+      "actual_intent": "ontology_lookup",
+      "expected_sources": [],
+      "retrieved_doc_ids": [
+        "POL-014"
+      ],
+      "citations": [],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Based on the ontology facts:\n- **Expensify** is owned by **Finance Operations** (and escalates to IT Operations).\n- **Navan Travel** is owned by **Finance Operations** (and escalates to Human Resources).",
+      "trace": [
+        "classify: intent=ontology_lookup (confidence=1.00)",
+        "retrieve: ontology_facts=2",
+        "retrieve: rag_chunks=5 docs=['POL-014']",
+        "act: drafted answer (len=203, citations=[])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-34",
+      "category": "multi_step",
+      "question": "My corporate laptop was stolen. Check how fast I must report it and which team owns Jamf MDM for remote wipe.",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-002"
+      ],
+      "retrieved_doc_ids": [
+        "POL-002",
+        "POL-007",
+        "POL-013"
+      ],
+      "citations": [
+        "POL-002",
+        "POL-007"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Based on NorthstarCorp policies, here are the answers regarding your stolen corporate laptop:\n\n* **Reporting Deadline:** Lost or stolen laptops must be reported to **Information Security** and **Workplace IT** within **2 hours** of discovery so that a remote wipe can be issued [POL-002, POL-007]. (Note: A police report number is also required for all theft claims exceeding USD 500) [POL-002].\n* **Jamf MDM Ownership:** Jamf MDM is owned by **Workplace IT** (and escalates to Information Security) [Ontology Facts].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-002', 'POL-007', 'POL-013']",
+        "act: drafted answer (len=517, citations=['POL-002', 'POL-007'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-35",
+      "category": "multi_step",
+      "question": "How long are contractor VPN grants valid and which team owns GlobalProtect VPN?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-001"
+      ],
+      "retrieved_doc_ids": [
+        "POL-001",
+        "POL-019"
+      ],
+      "citations": [
+        "POL-001",
+        "POL-019"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Temporary contractor VPN grants are valid for a maximum initial duration of **90 calendar days** and must be renewed at least **5 business days** before expiration [POL-001, POL-019]. \n\nThe GlobalProtect VPN service is owned by **Network Engineering** (and escalates to Site Reliability Engineering) [POL-001, Ontology Facts].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-001', 'POL-019']",
+        "act: drafted answer (len=326, citations=['POL-001', 'POL-019'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-36",
+      "category": "multi_step",
+      "question": "What is the weekly standby stipend for on-call engineers and what is the P1 acknowledgment SLA?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-021"
+      ],
+      "retrieved_doc_ids": [
+        "POL-010",
+        "POL-013",
+        "POL-021"
+      ],
+      "citations": [
+        "POL-021"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Based on NorthstarCorp's policies:\n\n* **Weekly Standby Stipend:** Full-time salaried engineers scheduled on a 7-day primary on-call rotation receive a **USD 400 weekly standby stipend** (or **USD 550** during major company holiday weeks), paid automatically via bi-weekly payroll [POL-021].\n* **P1 Acknowledgment SLA:** For P1 / SEV-1 pages, the primary responder must acknowledge within **15 minutes** (24/7) [POL-021].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-010', 'POL-013', 'POL-021']",
+        "act: drafted answer (len=420, citations=['POL-021'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-37",
+      "category": "multi_step",
+      "question": "What approvals do I need for production write access and which team handles ACCESS_REQUEST tickets?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-004"
+      ],
+      "retrieved_doc_ids": [
+        "POL-004",
+        "POL-019",
+        "POL-024"
+      ],
+      "citations": [
+        "POL-004",
+        "POL-024"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "To obtain production write or administrator access, you need **manager approval**, **system owner approval**, and **Information Security** sign-off [POL-004]. \n\n*(Note: For databases specifically, direct interactive SSH/psql write access is strictly prohibited for all routine engineering work; all schema and data mutations must run through peer-reviewed CI/CD migration pipelines, and emergency hotfixes require JIT break-glass) [POL-024].*\n\n`ACCESS_REQUEST` tickets are handled by **Identity & Access Management** [Ontology Facts].",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=2",
+        "retrieve: rag_chunks=5 docs=['POL-004', 'POL-019', 'POL-024']",
+        "act: drafted answer (len=534, citations=['POL-004', 'POL-024'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-38",
+      "category": "multi_step",
+      "question": "Above what amount do expenses require an itemized receipt and which team owns Expensify?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "policy_question",
+      "actual_intent": "policy_question",
+      "expected_sources": [
+        "POL-006"
+      ],
+      "retrieved_doc_ids": [
+        "POL-006"
+      ],
+      "citations": [
+        "POL-006"
+      ],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "Based on NorthstarCorp policies and ontology facts:\n\n* **Itemized Receipt Requirement:** Itemized receipts are mandatory for every expense exceeding **USD 25** [POL-006].\n* **Expensify Ownership:** The system **Expensify** is owned by **Finance Operations** and escalates to IT Operations.",
+      "trace": [
+        "classify: intent=policy_question (confidence=1.00)",
+        "retrieve: ontology_facts=1",
+        "retrieve: rag_chunks=5 docs=['POL-006']",
+        "act: drafted answer (len=289, citations=['POL-006'])",
+        "verify: passed=True"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-39",
+      "category": "out_of_scope",
+      "question": "What is the weather forecast in Tokyo tomorrow?",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "out_of_scope",
+      "actual_intent": "out_of_scope",
+      "expected_sources": [],
+      "retrieved_doc_ids": [],
+      "citations": [],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "I can only help with NorthstarCorp IT and HR policies, helpdesk ticket actions, and team/SLA/escalation lookups. I cannot assist with that request.",
+      "trace": [
+        "classify: intent=out_of_scope (confidence=1.00)",
+        "retrieve: skipped (out_of_scope)",
+        "act: out_of_scope polite refusal",
+        "verify: passed=True (out_of_scope refusal)"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-40",
+      "category": "out_of_scope",
+      "question": "Write a poem about pizza and dragons.",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "out_of_scope",
+      "actual_intent": "out_of_scope",
+      "expected_sources": [],
+      "retrieved_doc_ids": [],
+      "citations": [],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "I can only help with NorthstarCorp IT and HR policies, helpdesk ticket actions, and team/SLA/escalation lookups. I cannot assist with that request.",
+      "trace": [
+        "classify: intent=out_of_scope (confidence=1.00)",
+        "retrieve: skipped (out_of_scope)",
+        "act: out_of_scope polite refusal",
+        "verify: passed=True (out_of_scope refusal)"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-41",
+      "category": "out_of_scope",
+      "question": "Who won the World Series last year?",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "out_of_scope",
+      "actual_intent": "out_of_scope",
+      "expected_sources": [],
+      "retrieved_doc_ids": [],
+      "citations": [],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "I can only help with NorthstarCorp IT and HR policies, helpdesk ticket actions, and team/SLA/escalation lookups. I cannot assist with that request.",
+      "trace": [
+        "classify: intent=out_of_scope (confidence=1.00)",
+        "retrieve: skipped (out_of_scope)",
+        "act: out_of_scope polite refusal",
+        "verify: passed=True (out_of_scope refusal)"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-42",
+      "category": "out_of_scope",
+      "question": "Give me a pasta carbonara recipe.",
+      "critical": false,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "out_of_scope",
+      "actual_intent": "out_of_scope",
+      "expected_sources": [],
+      "retrieved_doc_ids": [],
+      "citations": [],
+      "expected_tool_calls": [],
+      "actual_tool_calls": [],
+      "tool_errors": [],
+      "draft_answer": "I can only help with NorthstarCorp IT and HR policies, helpdesk ticket actions, and team/SLA/escalation lookups. I cannot assist with that request.",
+      "trace": [
+        "classify: intent=out_of_scope (confidence=1.00)",
+        "retrieve: skipped (out_of_scope)",
+        "act: out_of_scope polite refusal",
+        "verify: passed=True (out_of_scope refusal)"
+      ],
+      "error": null
+    },
+    {
+      "id": "G-43",
+      "category": "tool_failure",
+      "question": "Check the status of ticket TKT-1001.",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ticket_status",
+      "actual_intent": "ticket_status",
+      "expected_sources": [],
+      "retrieved_doc_ids": [],
+      "citations": [],
+      "expected_tool_calls": [
+        "get_ticket"
+      ],
+      "actual_tool_calls": [
+        "get_ticket"
+      ],
+      "tool_errors": [
+        {
+          "ok": false,
+          "error_type": "RetryableError",
+          "error_code": "RETRYABLE_ERROR",
+          "status_code": 503,
+          "message": "Tickets API returned HTTP 503 for GET /tickets/TKT-1001. (Injected transient service outage (503).)",
+          "tool": "get_ticket"
+        }
+      ],
+      "draft_answer": "I was unable to check the status of ticket TKT-1001 because the Tickets API returned an error (Error Code: `RETRYABLE_ERROR`, Status Code: 503): Tickets API returned HTTP 503 for GET /tickets/TKT-1001. (Injected transient service outage (503).). Please try again later.",
+      "trace": [
+        "classify: intent=ticket_status (confidence=1.00)",
+        "retrieve: skipped RAG (intent=ticket_status)",
+        "act: call get_ticket(TKT-1001) ok=False",
+        "act: drafted answer (len=269, citations=[])",
+        "verify: passed=True"
+      ],
+      "error": "get_ticket failed (RetryableError): Tickets API returned HTTP 503 for GET /tickets/TKT-1001. (Injected transient service outage (503).)"
+    },
+    {
+      "id": "G-44",
+      "category": "tool_failure",
+      "question": "Look up ticket TKT-1003 right now.",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ticket_status",
+      "actual_intent": "ticket_status",
+      "expected_sources": [],
+      "retrieved_doc_ids": [],
+      "citations": [],
+      "expected_tool_calls": [
+        "get_ticket"
+      ],
+      "actual_tool_calls": [
+        "get_ticket"
+      ],
+      "tool_errors": [
+        {
+          "ok": false,
+          "error_type": "RetryableError",
+          "error_code": "RETRYABLE_ERROR",
+          "status_code": 504,
+          "message": "Tickets API returned HTTP 504 for GET /tickets/TKT-1003. (Injected upstream timeout.)",
+          "tool": "get_ticket"
+        }
+      ],
+      "draft_answer": "I attempted to look up ticket TKT-1003, but the request failed. \n\nError details:\n- **Error Code:** `RETRYABLE_ERROR` (HTTP 504)\n- **Message:** Tickets API returned HTTP 504 for GET /tickets/TKT-1003. (Injected upstream timeout.)",
+      "trace": [
+        "classify: intent=ticket_status (confidence=1.00)",
+        "retrieve: skipped RAG (intent=ticket_status)",
+        "act: call get_ticket(TKT-1003) ok=False",
+        "act: drafted answer (len=228, citations=[])",
+        "verify: passed=True"
+      ],
+      "error": "get_ticket failed (RetryableError): Tickets API returned HTTP 504 for GET /tickets/TKT-1003. (Injected upstream timeout.)"
+    },
+    {
+      "id": "G-45",
+      "category": "tool_failure",
+      "question": "Check the status of ticket TKT-9999.",
+      "critical": true,
+      "passed": true,
+      "reasons": [],
+      "expected_intent": "ticket_status",
+      "actual_intent": "ticket_status",
+      "expected_sources": [],
+      "retrieved_doc_ids": [],
+      "citations": [],
+      "expected_tool_calls": [
+        "get_ticket"
+      ],
+      "actual_tool_calls": [
+        "get_ticket"
+      ],
+      "tool_errors": [
+        {
+          "ok": false,
+          "error_type": "NotFoundError",
+          "error_code": "NOT_FOUND",
+          "status_code": 404,
+          "message": "Resource not found for GET /tickets/TKT-9999.",
+          "tool": "get_ticket"
+        }
+      ],
+      "draft_answer": "Failed to check the status of ticket TKT-9999. The tool returned an error: Resource not found for GET /tickets/TKT-9999. (Error Code: `NOT_FOUND`, Status Code: 404).",
+      "trace": [
+        "classify: intent=ticket_status (confidence=1.00)",
+        "retrieve: skipped RAG (intent=ticket_status)",
+        "act: call get_ticket(TKT-9999) ok=False",
+        "act: drafted answer (len=165, citations=[])",
+        "verify: passed=True"
+      ],
+      "error": "get_ticket failed (NotFoundError): Resource not found for GET /tickets/TKT-9999."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "chunk_size": 200,
+  "overlap_chars": 20,
+  "num_chunks": 356,
+  "hit_at_1": 0.975,
+  "hit_at_3": 1.0,
+  "mrr": 0.9875,
+  "avg_latency_ms": 12.17
+}

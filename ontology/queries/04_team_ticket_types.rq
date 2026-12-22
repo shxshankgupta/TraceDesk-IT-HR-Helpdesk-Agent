@@ -1,0 +1,11 @@
+PREFIX : <https://northstarcorp.internal/ontology/helpdesk#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?teamLabel ?ticketTypeLabel
+WHERE {
+  ?team a :Team ;
+        rdfs:label ?teamLabel ;
+        :handles ?tt .
+  ?tt rdfs:label ?ticketTypeLabel .
+}
+ORDER BY ?teamLabel ?ticketTypeLabel

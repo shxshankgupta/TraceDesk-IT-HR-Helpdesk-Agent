@@ -1,0 +1,36 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Vector stores & local databases
+chroma_db/
+data/chroma_db/
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+*.chroma
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Coverage & temp
+htmlcov/
+.coverage
+*.log
+.DS_Store
+scratch/

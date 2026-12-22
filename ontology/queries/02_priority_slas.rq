@@ -1,0 +1,10 @@
+PREFIX : <https://northstarcorp.internal/ontology/helpdesk#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?priorityLabel ?slaHours
+WHERE {
+  ?p a :Priority ;
+     rdfs:label ?priorityLabel ;
+     :hasSLAHours ?slaHours .
+}
+ORDER BY ?slaHours

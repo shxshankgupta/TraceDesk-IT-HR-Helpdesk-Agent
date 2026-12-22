@@ -1,0 +1,16 @@
+PREFIX : <https://northstarcorp.internal/ontology/helpdesk#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?ticketTypeLabel ?ownerTeamLabel ?escalatesToTeamLabel ?defaultPriorityLabel ?slaHours
+WHERE {
+  ?tt a :TicketType ;
+      rdfs:label ?ticketTypeLabel ;
+      :ownedBy ?owner ;
+      :escalatesTo ?esc ;
+      :hasDefaultPriority ?prio .
+  ?owner rdfs:label ?ownerTeamLabel .
+  ?esc rdfs:label ?escalatesToTeamLabel .
+  ?prio rdfs:label ?defaultPriorityLabel ;
+        :hasSLAHours ?slaHours .
+}
+ORDER BY ?ticketTypeLabel
